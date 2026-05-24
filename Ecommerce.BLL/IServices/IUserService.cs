@@ -1,4 +1,5 @@
 ﻿using Ecommerce.BLL.Dtos;
+using Ecommerce.BLL.Dtos.UserDTOs;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -7,13 +8,17 @@ namespace Ecommerce.BLL.IServices
 {
     public interface IUserService
     {
-        IEnumerable<GetUserDto> GetAllUsers();
-        GetUserDto GetUserByEmail(string email);
-        void AddUser(AddUserDto userDto);
-        void DeleteUser(int id);
+        Task<IEnumerable<GetUserDto>> GetAllUsers();
+        Task<GetUserDto> GetUserByEmail(string email);
 
-        void UpdateUser(string email, string newFirstName, string newLastName);
+        Task<GetUserDTO> GetUserByIDAsync(string id);
+        Task AddUser(AddUserDto userDto);
+        Task DeleteUser(string id);
 
-        void saveuserdata();
+        Task UpdateUser(string id, string UserName);
+
+        Task SaveUserData();
+
+        Task<IEnumerable<GetUserDTO>> GetAllUsersAsync();
     }
 }

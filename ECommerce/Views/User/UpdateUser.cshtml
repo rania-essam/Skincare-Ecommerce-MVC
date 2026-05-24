@@ -1,21 +1,35 @@
-﻿@model Ecommerce.BLL.Dtos.GetUserDto
+﻿
+@model ECommerce.PL.ViewModels.UserVms.UpdateUserVm
 
 @{
     ViewData["Title"] = "Update User";
+    var parts = (Model.name ?? "?").Split(' ');
+    var initials = string.Join("", parts.Take(2).Select(w => w.Length > 0 ? w[0].ToString().ToUpper() : ""));
 }
-
 <style>
+    @@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+
     :root {
-        --bg:          #0d0f14;
-        --surface:     #13161e;
-        --surface2:    #1a1e29;
-        --border:      #252a38;
-        --accent:      #4f7cff;
-        --accent-glow: rgba(79,124,255,0.18);
-        --text:        #e8eaf0;
-        --muted:       #6b7494;
-        --error:       #ff4f6a;
-        --error-glow:  rgba(255,79,106,0.12);
+        /* Hades / Underworld Palette */
+        --bg: chocolate;
+        --surface: #1C1815;
+        --surface2: #26211E;
+        --border: #3D352F;
+        /* Brown & Beige Accents */
+        --accent: #D2B48C;
+        --accent-lt: #F5F5DC;
+        --accent-glow: rgba(210, 180, 140, 0.1);
+        --accent-dark: #8B4513;
+        /* Feedback & Text */
+        --danger: #922B21;
+        --text: #E5D3B3;
+        --muted: #8E7F71;
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
     }
 
     body {
@@ -27,6 +41,9 @@
         align-items: center;
         justify-content: center;
         padding: 40px 20px;
+        /* Node Grid Pattern */
+        background-image: radial-gradient(circle, rgba(210, 180, 140, 0.05) 1px, transparent 1px);
+        background-size: 28px 28px;
     }
 
     .form-shell {
@@ -45,319 +62,271 @@
         margin-bottom: 28px;
         transition: color 0.15s;
     }
-    .back-link:hover { color: var(--text); }
-    .back-link svg { width: 14px; height: 14px; }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        .back-link svg {
+            width: 14px;
+            height: 14px;
+        }
 
     .form-card {
         background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 20px;
+        border: 1.5px solid var(--border);
+        border-radius: 12px;
         padding: 36px 32px 32px;
-        box-shadow: 0 24px 80px rgba(0,0,0,0.4);
+        box-shadow: 0 20px 50px rgba(0,0,0,0.5);
         position: relative;
         overflow: hidden;
     }
 
-    /* Accent glow blob */
-    .form-card::before {
-        content: '';
-        position: absolute;
-        top: -60px; right: -60px;
-        width: 200px; height: 200px;
-        background: radial-gradient(circle, rgba(79,124,255,0.1) 0%, transparent 70%);
-        pointer-events: none;
-    }
+        /* Node pattern in card corner */
+        .form-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 140px;
+            height: 140px;
+            background-image: radial-gradient(circle, rgba(139, 69, 19, 0.15) 1.5px, transparent 1.5px);
+            background-size: 18px 18px;
+            pointer-events: none;
+        }
 
-    /* Current user badge */
     .current-user {
         display: flex;
         align-items: center;
         gap: 12px;
         background: var(--surface2);
         border: 1px solid var(--border);
-        border-radius: 12px;
+        border-radius: 8px;
         padding: 12px 16px;
         margin-bottom: 28px;
     }
 
     .avatar {
-        width: 38px;
-        height: 38px;
-        border-radius: 50%;
-        background: linear-gradient(135deg, var(--accent), #8b5cf6);
+        width: 40px;
+        height: 40px;
+        border-radius: 6px;
+        background: linear-gradient(135deg, var(--accent-dark), #3D2B1F);
         display: flex;
         align-items: center;
         justify-content: center;
+        color: var(--accent-lt);
         font-family: 'Syne', sans-serif;
-        font-size: 0.78rem;
+        font-size: 0.85rem;
         font-weight: 800;
-        color: #fff;
-        flex-shrink: 0;
     }
 
     .current-user-label {
-        font-size: 0.7rem;
+        font-size: 0.65rem;
         color: var(--muted);
-        font-weight: 500;
         text-transform: uppercase;
-        letter-spacing: 0.08em;
+        letter-spacing: 0.1em;
     }
 
     .current-user-email {
         font-size: 0.85rem;
-        color: var(--text);
+        color: var(--accent);
         font-weight: 500;
-        margin-top: 1px;
     }
 
     .form-title {
         font-family: 'Syne', sans-serif;
-        font-size: 1.6rem;
+        font-size: 1.8rem;
         font-weight: 800;
-        letter-spacing: -0.03em;
-        background: linear-gradient(135deg, #fff 40%, var(--accent));
+        background: linear-gradient(135deg, var(--accent-lt), var(--accent-dark));
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
-        background-clip: text;
-        margin-bottom: 6px;
+        margin-bottom: 8px;
     }
 
     .form-subtitle {
-        font-size: 0.83rem;
+        font-size: 0.85rem;
         color: var(--muted);
-        font-weight: 300;
-        margin-bottom: 28px;
+        margin-bottom: 32px;
     }
 
     .section-label {
         font-family: 'Syne', sans-serif;
         font-size: 0.65rem;
         font-weight: 700;
-        letter-spacing: 0.1em;
         text-transform: uppercase;
         color: var(--muted);
-        margin-bottom: 14px;
+        margin-bottom: 20px;
         display: flex;
         align-items: center;
         gap: 10px;
     }
-    .section-label::after {
-        content: '';
-        flex: 1;
-        height: 1px;
-        background: var(--border);
-    }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
 
     .field-row {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 14px;
-        margin-bottom: 20px;
+        gap: 16px;
+        margin-bottom: 24px;
     }
 
     .field {
         display: flex;
         flex-direction: column;
-        gap: 6px;
+        gap: 8px;
     }
 
-    .field label {
-        font-size: 0.78rem;
-        font-weight: 500;
-        color: var(--muted);
-    }
+        .field label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--muted);
+        }
 
     .field-wrapper {
         position: relative;
     }
 
-    .field-wrapper svg {
-        position: absolute;
-        left: 13px;
-        top: 50%;
-        transform: translateY(-50%);
-        width: 15px; height: 15px;
-        color: var(--muted);
-        pointer-events: none;
-        transition: color 0.2s;
-    }
+        .field-wrapper svg {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 16px;
+            color: var(--muted);
+        }
 
     .field input {
         width: 100%;
         background: var(--surface2);
         border: 1px solid var(--border);
-        border-radius: 10px;
-        padding: 11px 14px 11px 40px;
+        border-radius: 8px;
+        padding: 12px 12px 12px 38px;
         color: var(--text);
         font-family: 'DM Sans', sans-serif;
-        font-size: 0.9rem;
         outline: none;
-        transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+        transition: 0.2s;
     }
 
-    .field input::placeholder { color: #3a4155; }
+        .field input:focus {
+            border-color: var(--accent);
+            background: #1a1614;
+            box-shadow: 0 0 0 4px var(--accent-glow);
+        }
 
-    .field input:focus {
-        border-color: var(--accent);
-        box-shadow: 0 0 0 3px var(--accent-glow);
-        background: #161b28;
-    }
-
-    .field-wrapper:focus-within svg { color: var(--accent); }
-
-    .field-validation-error {
-        font-size: 0.75rem;
-        color: var(--error);
-    }
-
-    input.input-validation-error {
-        border-color: var(--error) !important;
-        box-shadow: 0 0 0 3px var(--error-glow) !important;
-    }
-
+    /* Buttons */
     .btn-row {
         display: flex;
-        gap: 10px;
-        margin-top: 4px;
+        gap: 12px;
+        margin-top: 10px;
     }
 
     .btn-submit {
-        flex: 1;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        background: var(--accent);
-        color: #fff;
+        flex: 2;
+        background: linear-gradient(135deg, var(--accent-dark), #5D2E0C);
+        color: var(--accent-lt);
         font-family: 'Syne', sans-serif;
-        font-size: 0.88rem;
         font-weight: 700;
-        letter-spacing: 0.02em;
-        padding: 13px;
+        padding: 14px;
         border: none;
-        border-radius: 10px;
+        border-radius: 8px;
         cursor: pointer;
-        box-shadow: 0 0 28px var(--accent-glow);
-        transition: transform 0.15s, box-shadow 0.15s;
+        transition: 0.2s;
     }
 
-    .btn-submit:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 6px 36px rgba(79,124,255,0.4);
-    }
-
-    .btn-submit svg { width: 15px; height: 15px; }
+        .btn-submit:hover {
+            filter: brightness(1.2);
+            transform: translateY(-2px);
+        }
 
     .btn-cancel {
         flex: 1;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        background: var(--surface2);
-        color: var(--text);
+        background: transparent;
+        color: var(--muted);
         font-family: 'Syne', sans-serif;
-        font-size: 0.88rem;
         font-weight: 700;
-        letter-spacing: 0.02em;
-        padding: 13px;
+        padding: 14px;
         border: 1px solid var(--border);
-        border-radius: 10px;
+        border-radius: 8px;
         text-decoration: none;
-        transition: background 0.15s, border-color 0.15s;
+        text-align: center;
+        transition: 0.2s;
     }
 
-    .btn-cancel:hover {
-        background: var(--border);
-        border-color: rgba(79,124,255,0.3);
-        color: var(--text);
-    }
-
-    .btn-cancel svg { width: 15px; height: 15px; }
+        .btn-cancel:hover {
+            background: var(--surface2);
+            color: var(--accent-lt);
+            border-color: var(--muted);
+        }
 
     @@keyframes fadeUp {
-        from { opacity: 0; transform: translateY(20px); }
-        to   { opacity: 1; transform: translateY(0); }
-    }
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
 
-    @@media (max-width: 480px) {
-        .field-row { grid-template-columns: 1fr; }
-        .form-card { padding: 28px 20px; }
-        .btn-row { flex-direction: column; }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
     }
 </style>
 
 <div class="form-shell">
-
+    @* Back Link to Index *@
     <a asp-action="ShowAll" class="back-link">
         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+            <path stroke-linecap="round" d="M15 19l-7-7 7-7" />
         </svg>
-        Back to Users
+        Return to Nexus
     </a>
 
     <div class="form-card">
+       
 
-        <div class="current-user">
-            <div class="avatar">
-                @{
-                    var parts = (Model.Fullname ?? "?").Split(' ');
-                    var initials = string.Join("", parts.Take(2).Select(w => w.Length > 0 ? w[0].ToString().ToUpper() : ""));
-                }
-                @initials
-            </div>
-            <div>
-                <div class="current-user-label">Editing account</div>
-                <div class="current-user-email">@Model.Email</div>
-            </div>
-        </div>
+        <h1 class="form-title">Modify UserDATA </h1>
+        <p class="form-subtitle">Update identity records for this nexus account.</p>
+        <form asp-action="UpdateUser" asp-route-id="@Model.ID" method="post" style="width: 100%;">
+         
+            <input type="hidden" name="ID" value="@Model.ID" />
+            <input type="hidden" name="Email" value="@Model.Email" />
 
-        <h1 class="form-title">Update User</h1>
-        <p class="form-subtitle">Change the name details below and save.</p>
+            <div class="section-label">Identity Metadata</div>
 
-        <form asp-action="UpdateUser" method="post" novalidate>
+            <div class="field-row" style="grid-template-columns: 1fr; gap: 20px;">
 
-            <input type="hidden" name="email" value="@Model.Email" />
-
-            <div class="section-label">New Details</div>
-
-            <div class="field-row">
                 <div class="field">
-                    <label>First Name</label>
+                    <label>Current Email</label>
                     <div class="field-wrapper">
-                        <input name="newFirstName" placeholder="John" />
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                            <path stroke-linecap="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                            <path stroke-linecap="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                         </svg>
+                        <input name="Email" value="@Model.Email" placeholder="Enter Email" />
                     </div>
                 </div>
 
+               
                 <div class="field">
-                    <label>Last Name</label>
+                    <label>New Username</label>
                     <div class="field-wrapper">
-                        <input name="newLastName" placeholder="Doe" />
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                            <path stroke-linecap="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                            <path stroke-linecap="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                         </svg>
+                
+                        <input name="name" value="@Model.name" placeholder="Enter UserName" required />
                     </div>
                 </div>
+
             </div>
 
-            <div class="btn-row">
-                <a asp-action="ShowAll" class="btn-cancel">
-                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                    Cancel
-                </a>
-                <button type="submit" class="btn-submit">
-                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                        <path stroke-linecap="round" d="M5 13l4 4L19 7"/>
-                    </svg>
-                    Save Changes
-                </button>
+            <div class="btn-row" style="margin-top: 30px;">
+                <a asp-action="ShowAll" class="btn-cancel">Back To All</a>
+                <button type="submit" class="btn-submit">Commit Changes</button>
             </div>
-
         </form>
     </div>
 </div>

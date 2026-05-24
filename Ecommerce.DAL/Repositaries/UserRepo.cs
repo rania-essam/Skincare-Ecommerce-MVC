@@ -6,57 +6,27 @@ using System.Text;
 
 namespace Ecommerce.DAL.Repositaries
 {
-    public class UserRepo:IUserRepo
+    public class UserRepo : GenericRepo<ApplicationUser> , IUserRepo
     {
+
         private readonly AppDbContext _context;
 
-        public UserRepo(AppDbContext context)
+        public UserRepo(AppDbContext dbContext) : base(dbContext)
         {
-            _context = context;
+            _context = dbContext;
         }
 
-
-        public IEnumerable<User> GetAllUsers()
+        public async Task<ApplicationUser> GetUserByEmailAsync(string email)
         {
-            return _context.Users
-            .ToList();
+            // Email is not the primary key; use a query to find by Email
+            return await _context.Users.FirstOrDefaultAsync(u => u.Email == email);
         }
 
-
-        public User GetUserByEmail(string email)
+        public async Task<ApplicationUser> GetUserByIDAsync(string id)
         {
-            return _context.Users.FirstOrDefault(u => u.Email == email);
-        }
+            var user = await _context.Users.FindAsync(id);
 
-        public void AddUser(User user)
-        {
-            _context.Users.Add(user);
-            
-        }
-
-        public void UpdateUser(User user)
-        {
-            _context.Users.Update(user);
-           
-        }
-
-        public void DeleteUser(int id)
-        {
-            var user = _context.Users.Find(id);
-            if (user != null)
-            {
-                _context.Users.Remove(user);
-             
-            }
-            else
-            {
-                throw new Exception("User not Found ");
-            }
-        }
-
-        public void Savechanges()
-        {
-            _context.SaveChanges();
+            return user;
         }
     }
 }

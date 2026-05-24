@@ -1,8 +1,10 @@
 ﻿using Ecommerce.BLL.Dtos;
+using Ecommerce.BLL.Dtos.UserDTOs;
 using Ecommerce.BLL.IServices;
 using Ecommerce.DAL.Entities;
 using Ecommerce.DAL.IRepositaries;
 using Ecommerce.DAL.Repositaries;
+using Microsoft.Identity.Client;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -19,64 +21,110 @@ namespace Ecommerce.BLL.Services
             _userRepo = userRepo;
         }
 
-        public void AddUser(AddUserDto userDto)
+        public async Task AddUser(AddUserDto userDto)
         {
-            User user = new User
+            ApplicationUser user = new ApplicationUser
             {
-                FirstName= userDto.FirstName,
-                LastName= userDto.LastName,
-                Email=userDto.email,
-                PasswordHash = BCrypt.Net.BCrypt.HashPassword(userDto.password) 
-
+                  UserName = userDto.UserName,
+                  Email=userDto.email,
+                  PhoneNumber=userDto.phonenumber,
+                  Address=userDto.Address
             };
-            
-            _userRepo.AddUser(user);
+
+           await _userRepo.AddAsync(user);
         }
 
-        public void DeleteUser(int id)
+        public async Task DeleteUser(string id)
         {
-            _userRepo.DeleteUser(id);
+            await _userRepo.DeleteAsync(id);
         }
 
-        public IEnumerable<GetUserDto> GetAllUsers()
+        public async Task<IEnumerable<GetUserDto>> GetAllUsers()
         {
-            var users = _userRepo.GetAllUsers();
+            var users = await _userRepo.GetAllAsync();
 
+            if(users.Count() == 0 || users is null)
+                throw new Exception("No Users Found");
             return users.Select(u => new GetUserDto
             {
-                Id = u.Id,          
-                Fullname = u.FirstName + " " + u.LastName,
+                Fullname = u.UserName,
                 Email = u.Email
             }).ToList();
         }
 
-        public GetUserDto GetUserByEmail(string email)
+        public async Task<IEnumerable<GetUserDTO>> GetAllUsersAsync()
         {
-            var user=  _userRepo.GetUserByEmail(email);
+            var users = await _userRepo.GetAllAsync();
+            var result = new List<GetUserDTO>();
+
+            if (users == null)
+                return result;
+
+            foreach (var user in users)
+            {
+                if (user != null)
+                {
+                    result.Add(new GetUserDTO
+                    {
+                        id = user.Id,
+                        Name = user.UserName,
+                        Email = user.Email,
+                        Address = user.Address
+                    });
+                }
+            }
+
+            return result;
+        }
+
+        public async Task<GetUserDTO> GetUserByIDAsync(string id)
+        {
+            var user = await _userRepo.GetUserByIDAsync(id);
+            if (user == null) throw new Exception("User Not Found");
+
+            GetUserDTO userdto = new GetUserDTO()
+            {
+                id = user.Id,
+                Name = user.UserName,
+                Email = user.Email,
+                Address = user.Address
+            };
+            return userdto;
+        }
+
+        public async Task<GetUserDto> GetUserByEmail(string email)
+        {
+            var user = await _userRepo.GetUserByEmailAsync(email);
             if (user == null)
                 throw new Exception("User Can’t be found ");
 
             GetUserDto res = new GetUserDto
             {
-                Fullname=user.FirstName+" "+user.LastName,
-                Email=user.Email
+                Fullname = user.UserName,
+                Email = user.Email
             };
             return res;
         }
 
-        public void saveuserdata()
+      
+
+        public async Task SaveUserData()
         {
-            _userRepo.Savechanges();
+            await _userRepo.SaveChangesAsync();
         }
 
-        public void UpdateUser(string email, string newFirstName, string newLastName)
+        public async Task UpdateUser(string id, string UserName)
         {
-          
-            var user = _userRepo.GetUserByEmail(email);
 
-            user.FirstName = newFirstName;
-            user.LastName = newLastName;
-     
+            var user = await _userRepo.GetUserByIDAsync(id);
+
+            if(user is null)
+                throw new Exception("User Can’t be found ");
+            user.UserName = UserName;
+
+            await _userRepo.UpdateAsync(user);
+
         }
+
     }
 }

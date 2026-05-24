@@ -8,13 +8,16 @@ namespace Ecommerce.DAL.Entities
     {
         public int Id { get; set; }
 
-        public DateTime OrderDate { get; set; }
+        public string UserId { get; set; }
+        public ApplicationUser User { get; set; }
 
-        public decimal TotalAmount { get; set; }
+        public DateTime CreatedAt { get; set; } = DateTime.Now;
 
-        public string Status { get; set; }
+        public decimal TotalPrice { get; set; }
 
-        public User user { get; set; }
-        public int UserId { get; set; }
+        public string Status { get; set; } = "Pending";
+
+        public ICollection<OrderItem> Items { get; set; }
+            = new List<OrderItem>();
     }
 }

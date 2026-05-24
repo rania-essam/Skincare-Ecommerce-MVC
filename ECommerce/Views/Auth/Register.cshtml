@@ -1,0 +1,81 @@
+﻿@using ECommerce.PL.ViewModels.Userauth
+@model CreateAccountVM
+
+@{
+    ViewData["Title"] = "Join R bloom";
+}
+<style>
+    /* الحاوية الأساسية */
+    .auth-wrapper {
+        background-image: url('/Images/ppg.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        min-height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 50px 20px;
+    }
+
+    .auth-card {
+        background-color: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        width: 100%;
+        max-width: 450px;
+        text-align: center;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+        text-align: left;
+    }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+</style>
+
+<div class="auth-wrapper">
+    <div class="auth-card">
+        <h2>Plant Your Roots</h2>
+        <p>Create an account to join the R bloom family.</p>
+
+        <form asp-action="Register" asp-controller="Auth" method="post">
+
+            <div class="form-group">
+                <label for="FullName">Full Name</label>
+                <input type="text" id="FullName" name="UserName" placeholder="Enter ur Name " required />
+            </div>
+
+            <div class="form-group">
+                <label for="Email">Email Address</label>
+                <input type="email" id="Email" name="Email" placeholder="Enter ur Email" required />
+            </div>
+
+            <div class="form-group">
+                <label for="Password">Password</label>
+                <input type="password" id="Password" name="Password" placeholder="Create a password" required />
+            </div>
+
+            <div class="form-group">
+                <label for="ConfirmPassword">Confirm Password</label>
+                <input type="password" id="ConfirmPassword" name="ConfirmPassword" placeholder="Confirm password" required />
+            </div>
+
+            <button type="submit" class="btn-terra" style="width: 100%; margin-top: 10px;">Create Account</button>
+        </form>
+
+        <div style="margin-top: 25px; font-size: 0.9rem;">
+            Already blooming with us? <a href="@Url.Action("Login", "Auth")" class="auth-links">Sign In.</a>
+        </div>
+    </div>
+</div>

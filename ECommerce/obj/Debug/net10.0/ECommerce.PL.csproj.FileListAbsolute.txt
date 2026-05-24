@@ -67,7 +67,6 @@ G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
 G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\scopedcss\bundle\ECommerce.PL.styles.css
 G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\scopedcss\projectbundle\ECommerce.PL.bundle.scp.css
-G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\compressed\z3oevm3azt-{0}-b9sayid5wm-b9sayid5wm.gz
 G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\compressed\och4p97r1g-{0}-61n19gt1b8-61n19gt1b8.gz
 G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\compressed\2wd6srx6l3-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\compressed\sba5o2bz6n-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -228,3 +227,6 @@ G:\ITI\MVC\ECommerce\ECommerce\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Works
 G:\ITI\MVC\ECommerce\ECommerce\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 G:\ITI\MVC\ECommerce\ECommerce\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 G:\ITI\MVC\ECommerce\ECommerce\bin\Debug\net10.0\BCrypt.Net-Next.dll
+G:\ITI\MVC\ECommerce\ECommerce\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\ECommerce.PL.sourcelink.json
+G:\ITI\MVC\ECommerce\ECommerce\obj\Debug\net10.0\compressed\z3oevm3azt-{0}-ye7pxnlhgx-ye7pxnlhgx.gz

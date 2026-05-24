@@ -2,6 +2,8 @@
 using ECommerce.PL.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 using Ecommerce.BLL.Dtos;
+using ECommerce.PL.ViewModels.UserVms;
+using Microsoft.AspNetCore.Authorization;
 namespace ECommerce.PL.Controllers
 {
     public class UserController : Controller
@@ -17,49 +19,96 @@ namespace ECommerce.PL.Controllers
 
         // add user
 
-        [HttpGet]  
+        [HttpGet]
+        [Authorize(Roles ="Admin")]
         public IActionResult AddUser()
         {
-            return View(); 
+            if (!ModelState.IsValid)
+            {
+                return BadRequest();
+            }
+            return View();
         }
 
-        [HttpPost] 
-
-        public IActionResult AddUser(AddUserDto addUserDto)
+        [HttpPost]
+        public async Task<IActionResult> AddUser(AddUserVM addUser)
         {
-
             if (!ModelState.IsValid)
-                return View(addUserDto); 
+            {
+                return View(addUser);
+            }
 
-            _userService.AddUser(addUserDto);
-            _userService.saveuserdata();
+            AddUserDto user = new AddUserDto()
+            {
+                email = addUser.UserEmail,
+                UserName = addUser.UserName,
+                Gender = addUser.Gender,
+                Address = addUser.Address,
+                phonenumber = addUser.phonenumber
+            };
+
+            await _userService.AddUser(user);
+            await _userService.SaveUserData();
+
             return RedirectToAction("ShowAll");
         }
 
+
+
         //show user
         [HttpGet]
-        public IActionResult GetUser(string email)
+        public async Task<IActionResult> ShowUser(string id)
         {
-            var user = _userService.GetUserByEmail(email);
+            if (!ModelState.IsValid)
+            {
+                return View("Model State is invalid ");
+            }
+            var user = await _userService.GetUserByIDAsync(id);
+
+            ShowUserVM showUserVM = new ShowUserVM()
+            {
+                ID=user.id,
+                NAME=user.Name,
+                email=user.Email,
+                address=user.Address
+
+
+            };
             if (user == null)
-                return null;
-            return View(user);
+                throw new Exception("User Not Found");
+        
+            return View(showUserVM);
         }
 
         // update user
 
         [HttpGet]
-        public IActionResult UpdateUser(string email)
+        public async Task<IActionResult> UpdateUser( string id )
         {
-            var user = _userService.GetUserByEmail(email); 
-            return View(user); 
+            if (!ModelState.IsValid)
+            {
+                return BadRequest();
+            }
+            var user = await _userService.GetUserByIDAsync(id);
+            UpdateUserVm send = new UpdateUserVm()
+            {
+                name = user.Name,
+                Email = user.Email,
+                ID=user.id
+            };
+
+            return View(send);
         }
 
         [HttpPost]
-        public IActionResult UpdateUser(string email, string newFirstName, string newLastName)
+        public async Task<IActionResult> UpdateUser(UpdateUserVm useru)
         {
-             _userService.UpdateUser(email,newFirstName,newLastName);
-             _userService.saveuserdata();
+            if (!ModelState.IsValid)
+            {
+                return BadRequest();
+            }
+            await _userService.UpdateUser(useru.ID, useru.name);
+            await _userService.SaveUserData();
 
             return RedirectToAction("ShowAll");
 
@@ -70,31 +119,41 @@ namespace ECommerce.PL.Controllers
 
         // GET — shows the confirmation page
         [HttpGet]
-        public IActionResult DeleteUser(int id)
+        public async Task<IActionResult> DeleteUser(string id)
         {
-            var users = _userService.GetAllUsers();
-            var user = users.FirstOrDefault(u => u.Id == id);
+            if (!ModelState.IsValid)
+            {
+                return View("Model State is Unvalid ");
+            }
+            var users = await _userService.GetAllUsersAsync();
+            var user = users.FirstOrDefault(u => u.id == id);
 
             if (user == null)
                 return NotFound();
 
-            var vm = new User
+            var vm = new ShowUserVM
             {
-                ID = user.Id,
-                UserName = user.Fullname,
-                UserEmail = user.Email
+                ID = user.id,
+                NAME = user.Name,
+                email = user.Email
             };
 
             return View(vm);
         }
 
 
-        // POST — actually deletes
+        //// POST — actually deletes
         [HttpPost, ActionName("DeleteUser")]
-        public IActionResult DeleteUserConfirmed(int id)
+        public async Task<IActionResult> DeleteUserConfirmed(string id)
         {
-            _userService.DeleteUser(id);
-            _userService.saveuserdata();
+            if (!ModelState.IsValid)
+            {
+                return BadRequest();
+            }
+            await _userService.GetUserByIDAsync(id);
+            await _userService.DeleteUser(id);
+            await _userService.SaveUserData();
+
             return RedirectToAction("ShowAll");
         }
 
@@ -107,15 +166,21 @@ namespace ECommerce.PL.Controllers
         // /user/showall
 
         [HttpGet]
-        public IActionResult ShowAll()
+        public async Task<IActionResult> ShowAll()
         {
-            var users = _userService.GetAllUsers();
-
-            var result = users.Select(u => new User
+            if (!ModelState.IsValid)
             {
-                ID = u.Id,  
-                UserEmail = u.Email,
-                UserName = u.Fullname
+                return BadRequest();
+            }
+
+            var users = await _userService.GetAllUsersAsync();
+
+            var result = users.Select(u => new ShowUserVM
+            {
+                ID = u.id,
+                email = u.Email,
+                NAME = u.Name,
+                address=u.Address
             });
 
             return View(result);

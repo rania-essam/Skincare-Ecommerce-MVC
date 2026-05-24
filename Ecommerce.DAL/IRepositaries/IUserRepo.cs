@@ -4,14 +4,10 @@ using System.Text;
 
 namespace Ecommerce.DAL.IRepositaries
 {
-    public interface IUserRepo
+    public interface IUserRepo : IGenericRepo<ApplicationUser>
     {
-        IEnumerable<User> GetAllUsers();
-        User GetUserByEmail(string email);
-        void AddUser(User user);
-        void UpdateUser(User user);
-        void DeleteUser(int id);
+       Task<ApplicationUser> GetUserByEmailAsync(string email);
 
-        void Savechanges();
+        Task<ApplicationUser> GetUserByIDAsync(string id );
     }
 }

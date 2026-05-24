@@ -9,18 +9,18 @@ namespace Ecommerce.BLL.Dtos
     {
 
         [Required]
-        public string FirstName { get; set; }
-        [Required]
-        public string LastName { get; set; }
-
-        [Required]
-        [MinLength(6)]
-
-        public string password { get; set; }
+        public string UserName { get; set; }
+       
 
 
         [Required]
         [EmailAddress]
         public string email { get; set; }
+
+
+        public string Gender { get; set; }
+
+        public string? Address { get; set; }
+        public string? phonenumber { get; set; }
     }
 }

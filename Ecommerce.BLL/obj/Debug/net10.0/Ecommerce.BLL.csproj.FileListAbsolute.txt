@@ -13,3 +13,4 @@ G:\ITI\MVC\ECommerce\Ecommerce.BLL\obj\Debug\net10.0\Ecommerce.BLL.dll
 G:\ITI\MVC\ECommerce\Ecommerce.BLL\obj\Debug\net10.0\refint\Ecommerce.BLL.dll
 G:\ITI\MVC\ECommerce\Ecommerce.BLL\obj\Debug\net10.0\Ecommerce.BLL.pdb
 G:\ITI\MVC\ECommerce\Ecommerce.BLL\obj\Debug\net10.0\ref\Ecommerce.BLL.dll
+G:\ITI\MVC\ECommerce\Ecommerce.BLL\obj\Debug\net10.0\Ecommerce.BLL.sourcelink.json

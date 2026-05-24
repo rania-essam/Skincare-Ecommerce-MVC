@@ -1,19 +1,21 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+﻿@model Ecommerce.DAL.Entities.Product;
+
+@{
+    ViewData["Title"] = "Home";
 }
 
 <style>
-    @@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap');
+    @@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Nunito:wght@300;400;600;700;800&display=swap');
 
     :root {
-        --bg: #0d0f14;
-        --surface: #13161e;
-        --surface2: #1a1e29;
-        --border: #252a38;
-        --accent: #4f7cff;
-        --accent-glow: rgba(79,124,255,0.18);
-        --text: #e8eaf0;
-        --muted: #6b7494;
+        --bg: #F5EFE6;
+        --surface: #FDFAF6;
+        --border: #E2D5C3;
+        --terra: #7D5A3C;
+        --terra-lt: #C4A882;
+        --bark: #3D2B1F;
+        --muted: #9C836A;
+        --green: #6B8F71;
     }
 
     * {
@@ -23,242 +25,276 @@
     }
 
     body {
+        font-family: 'Nunito', sans-serif;
         background: var(--bg);
-        font-family: 'DM Sans', sans-serif;
-        color: var(--text);
-        min-height: 100vh;
+        color: var(--bark);
+        overflow-x: hidden;
     }
 
-    /* ── Hero ── */
+    /* ══ Shared ══ */
+    .section {
+        padding: 80px 72px;
+    }
+
+    .section-center {
+        text-align: center;
+    }
+
+    .sec-title {
+        font-family: 'Playfair Display', serif;
+        font-size: clamp(1.8rem, 3vw, 2.4rem);
+        font-weight: 700;
+        color: var(--bark);
+        margin-bottom: 10px;
+    }
+
+    .sec-sub {
+        font-size: 0.92rem;
+        color: var(--muted);
+        font-weight: 300;
+        margin-bottom: 48px;
+    }
+
+    /* ══ HERO ══ */
     .hero {
+        min-height: 90vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        overflow: hidden;
+        position: relative;
+    }
+
+    /* Left: text */
+    .hero-text {
         display: flex;
         flex-direction: column;
-        align-items: center;
         justify-content: center;
-        text-align: center;
-        min-height: 88vh;
-        padding: 60px 24px;
+        padding: 80px 64px 80px 72px;
         position: relative;
-        overflow: hidden;
-        animation: fadeUp 0.6s ease both;
+        z-index: 2;
+        /* Soft fade into the nature image */
+        background: linear-gradient(105deg, #F5EFE6 55%, rgba(245,239,230,0.4) 100%);
     }
 
-        /* Background grid */
-        .hero::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background-image: linear-gradient(rgba(79,124,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(79,124,255,0.05) 1px, transparent 1px);
-            background-size: 48px 48px;
-            pointer-events: none;
-        }
-
-        /* Radial fade over grid */
-        .hero::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse 70% 60% at 50% 50%, transparent 30%, var(--bg) 100%);
-            pointer-events: none;
-        }
-
-    .hero-inner {
-        position: relative;
-        z-index: 1;
-        max-width: 680px;
-    }
-
-    /* Logo mark */
-    .logo-mark {
-        width: 72px;
-        height: 72px;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 20px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin: 0 auto 32px;
-        box-shadow: 0 0 40px var(--accent-glow);
-        animation: float 4s ease-in-out infinite;
-    }
-
-        .logo-mark svg {
-            width: 36px;
-            height: 36px;
-            color: var(--accent);
-        }
-
-    /* Badge */
     .hero-badge {
         display: inline-flex;
         align-items: center;
-        gap: 6px;
-        background: var(--surface2);
-        border: 1px solid var(--border);
-        border-radius: 20px;
-        padding: 5px 14px;
-        font-size: 0.75rem;
-        font-weight: 500;
-        color: var(--muted);
-        letter-spacing: 0.04em;
-        margin-bottom: 24px;
+        gap: 8px;
+        background: var(--terra-lt);
+        color: var(--bark);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        padding: 7px 18px;
+        border-radius: 50px;
+        margin-bottom: 28px;
+        width: fit-content;
     }
 
-        .hero-badge span {
-            width: 6px;
-            height: 6px;
-            background: var(--accent);
-            border-radius: 50%;
-            display: inline-block;
-            animation: pulse 2s ease-in-out infinite;
-        }
-
-    /* Heading */
-    .hero h1 {
-        font-family: 'Syne', sans-serif;
-        font-size: clamp(2.4rem, 6vw, 3.8rem);
-        font-weight: 800;
-        letter-spacing: -0.04em;
-        line-height: 1.05;
-        margin-bottom: 20px;
+    .hero-title {
+        font-family: 'Playfair Display', serif;
+        font-size: clamp(2.4rem, 5vw, 4rem);
+        font-weight: 700;
+        color: var(--bark);
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        margin-bottom: 22px;
     }
 
-        .hero h1 .gradient-text {
-            background: linear-gradient(135deg, #fff 30%, var(--accent));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-    .hero p {
-        font-size: 1.05rem;
+    .hero-desc {
+        font-size: 1rem;
         color: var(--muted);
         font-weight: 300;
-        line-height: 1.7;
-        max-width: 460px;
-        margin: 0 auto 40px;
+        line-height: 1.75;
+        max-width: 400px;
+        margin-bottom: 40px;
     }
 
-    /* CTA buttons */
-    .hero-ctas {
+    .hero-btns {
         display: flex;
-        gap: 12px;
-        justify-content: center;
+        gap: 14px;
         flex-wrap: wrap;
     }
 
     .btn-primary {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: var(--accent);
-        color: #fff;
-        font-family: 'Syne', sans-serif;
-        font-size: 0.88rem;
+        padding: 13px 30px;
+        background: var(--terra);
+        color: #FFF9F4;
+        border-radius: 50px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 0.9rem;
         font-weight: 700;
-        letter-spacing: 0.02em;
-        padding: 12px 24px;
-        border-radius: 10px;
         text-decoration: none;
-        box-shadow: 0 0 28px var(--accent-glow);
-        transition: transform 0.15s, box-shadow 0.15s;
+        border: none;
+        cursor: pointer;
+        transition: background 0.18s, transform 0.18s;
+        box-shadow: 0 6px 20px rgba(125,90,60,0.28);
     }
 
         .btn-primary:hover {
+            background: var(--bark);
             transform: translateY(-2px);
-            box-shadow: 0 6px 36px rgba(79,124,255,0.4);
+            color: #FFF9F4;
         }
 
-    .btn-secondary {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: var(--surface);
-        color: var(--text);
-        font-family: 'Syne', sans-serif;
-        font-size: 0.88rem;
+    .btn-outline {
+        padding: 13px 30px;
+        background: transparent;
+        color: var(--bark);
+        border-radius: 50px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 0.9rem;
         font-weight: 700;
-        letter-spacing: 0.02em;
-        padding: 12px 24px;
-        border-radius: 10px;
-        border: 1px solid var(--border);
         text-decoration: none;
-        transition: background 0.15s, border-color 0.15s;
+        border: 2px solid var(--border);
+        transition: border-color 0.18s, background 0.18s;
     }
 
-        .btn-secondary:hover {
-            background: var(--surface2);
-            border-color: rgba(79,124,255,0.3);
+        .btn-outline:hover {
+            border-color: var(--terra-lt);
+            background: rgba(196,168,130,0.08);
+            color: var(--bark);
         }
 
-        .btn-primary svg, .btn-secondary svg {
-            width: 16px;
-            height: 16px;
-        }
-
-    /* ── Feature cards ── */
-    .features {
-        max-width: 960px;
-        margin: 0 auto;
-        padding: 0 24px 80px;
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-        gap: 16px;
-        animation: fadeUp 0.6s 0.2s ease both;
+    /* Hero trust strip */
+    .hero-trust {
+        display: flex;
+        gap: 28px;
+        margin-top: 48px;
+        flex-wrap: wrap;
     }
 
-    .feat-card {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 28px 24px;
-        transition: border-color 0.2s, transform 0.2s;
+    .trust-item {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
     }
 
-        .feat-card:hover {
-            border-color: rgba(79,124,255,0.3);
-            transform: translateY(-3px);
-        }
+    .trust-num {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--bark);
+        line-height: 1;
+    }
 
-    .feat-icon {
-        width: 44px;
-        height: 44px;
-        background: var(--surface2);
-        border: 1px solid var(--border);
-        border-radius: 12px;
+    .trust-label {
+        font-size: 0.72rem;
+        font-weight: 300;
+        color: var(--muted);
+    }
+
+    .trust-sep {
+        width: 1px;
+        background: var(--border);
+        align-self: stretch;
+    }
+
+    /* Right: Nature background + illustrated product */
+    .hero-visual {
+        position: relative;
+        overflow: hidden;
+    }
+
+    /*
+         * ─────────────────────────────────────────────────────────────────
+         *  HOW TO ADD A REAL PHOTO HERE:
+         *  Replace the gradient background below with:
+         *
+         *    background: url('/images/hero-nature.jpg') center/cover no-repeat;
+         *
+         *  Place your photo in wwwroot/images/hero-nature.jpg
+         *  The SVG leaves will layer beautifully on top of any real photo.
+         * ─────────────────────────────────────────────────────────────────
+         */
+    .hero-bg 
+    {
+        position: absolute;
+        inset: 0;
+        /* 1. Replace 'forest-bg.jpg' with your actual file name
+           2. The linear-gradient creates a subtle dark overlay to keep the UI readable
+        */
+        background: linear-gradient(to right, rgba(245, 239, 230, 0.8) 0%, transparent 40%), url('/images/1.png') center/cover no-repeat;
+        z-index: 1;
+    }
+    /* Bokeh blobs */
+    .bokeh {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(42px);
+        pointer-events: none;
+    }
+
+    .bk1 {
+        width: 200px;
+        height: 200px;
+        top: -30px;
+        right: 40px;
+        background: #F5E8D0;
+        opacity: 0.55;
+    }
+
+    .bk2 {
+        width: 150px;
+        height: 150px;
+        bottom: 80px;
+        left: 30px;
+        background: #8FBC8F;
+        opacity: 0.30;
+    }
+
+    .bk3 {
+        width: 90px;
+        height: 90px;
+        top: 45%;
+        right: 15px;
+        background: #FFF5E0;
+        opacity: 0.45;
+    }
+
+    /* Decorative SVG nature elements */
+    .hero-nature-svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0.28;
+    }
+
+    /* Product bottle floating */
+    .hero-bottle {
+        position: absolute;
+        inset: 0;
         display: flex;
         align-items: center;
         justify-content: center;
-        margin-bottom: 16px;
-        color: var(--accent);
     }
 
-        .feat-icon svg {
-            width: 20px;
-            height: 20px;
+    /* Floating animations */
+    @@keyframes floatUp {
+        0%, 100% {
+            transform: translateY(0) rotate(-2deg);
         }
 
-    .feat-card h3 {
-        font-family: 'Syne', sans-serif;
-        font-size: 0.95rem;
-        font-weight: 700;
-        margin-bottom: 8px;
-        letter-spacing: -0.01em;
+        50% {
+            transform: translateY(-14px) rotate(-2deg);
+        }
     }
 
-    .feat-card p {
-        font-size: 0.83rem;
-        color: var(--muted);
-        line-height: 1.6;
-        font-weight: 300;
+    @@keyframes floatLeaf {
+        0%, 100% {
+            transform: translateY(0) rotate(0deg);
+        }
+
+        50% {
+            transform: translateY(-8px) rotate(5deg);
+        }
     }
 
-    /* Animations */
     @@keyframes fadeUp {
         from {
             opacity: 0;
-            transform: translateY(20px);
+            transform: translateY(24px);
         }
 
         to {
@@ -267,104 +303,1175 @@
         }
     }
 
-    @@keyframes float {
-        0%, 100% {
-            transform: translateY(0);
+    @@keyframes scrollTicker {
+        from {
+            transform: translateX(0);
         }
 
-        50% {
-            transform: translateY(-8px);
+        to {
+            transform: translateX(-50%);
         }
     }
 
-    @@keyframes pulse {
-        0%, 100% {
-            opacity: 1;
+    .hero-text {
+        animation: fadeUp 0.7s 0.1s ease both;
+    }
+
+    .hero-visual {
+        animation: fadeUp 0.7s 0.3s ease both;
+    }
+
+    .bottle-svg {
+        animation: floatUp 5s ease-in-out infinite;
+    }
+
+    /* Hero corner cards */
+    .hero-card {
+        position: absolute;
+        background: rgba(253,250,246,0.18);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(253,250,246,0.30);
+        border-radius: 16px;
+        padding: 14px 18px;
+    }
+
+    .hero-card-rating {
+        top: 28px;
+        right: 28px;
+        text-align: center;
+    }
+
+        .hero-card-rating .big {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #FFF9F4;
+            line-height: 1;
         }
 
-        50% {
-            opacity: 0.4;
+        .hero-card-rating .sm {
+            font-size: 0.62rem;
+            color: rgba(255,249,244,0.65);
+            letter-spacing: 0.08em;
+            margin-top: 3px;
+        }
+
+    .hero-card-trust {
+        bottom: 28px;
+        left: 28px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .trust-icon {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: rgba(107,143,113,0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .trust-icon svg {
+            width: 15px;
+            height: 15px;
+            color: #FFF9F4;
+        }
+
+    .hero-card-trust .tt {
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: #FFF9F4;
+    }
+
+    .hero-card-trust .ts {
+        font-size: 0.62rem;
+        color: rgba(255,249,244,0.6);
+    }
+
+    /* ══ TICKER ══ */
+    .ticker {
+        background: var(--bark);
+        height: 42px;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        white-space: nowrap;
+    }
+
+    .ticker-track {
+        display: flex;
+        animation: scrollTicker 20s linear infinite;
+    }
+
+    .ticker-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: rgba(253,250,246,0.7);
+        padding: 0 28px;
+    }
+
+    .ticker-dot {
+        width: 4px;
+        height: 4px;
+        border-radius: 50%;
+        background: var(--terra-lt);
+        flex-shrink: 0;
+    }
+
+    /* ══ FEATURES STRIP ══ */
+    .feat-strip {
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .feat-strip-item {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 26px 28px;
+        border-right: 1px solid var(--border);
+    }
+
+        .feat-strip-item:last-child {
+            border-right: none;
+        }
+
+    .feat-icon {
+        width: 42px;
+        height: 42px;
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--terra);
+        flex-shrink: 0;
+    }
+
+        .feat-icon svg {
+            width: 19px;
+            height: 19px;
+        }
+
+    .feat-title {
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: var(--bark);
+        margin-bottom: 2px;
+    }
+
+    .feat-sub {
+        font-size: 0.74rem;
+        color: var(--muted);
+        font-weight: 300;
+    }
+
+    /* ══ CATEGORIES ══ */
+    .cat-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+
+    .cat-card {
+        border-radius: 20px;
+        overflow: hidden;
+        text-decoration: none;
+        display: block;
+        background: var(--surface);
+        border: 1.5px solid var(--border);
+        transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+        box-shadow: 0 2px 12px rgba(61,43,31,0.06);
+    }
+
+        .cat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 36px rgba(61,43,31,0.12);
+            border-color: var(--terra-lt);
+        }
+
+            .cat-card:hover .cat-img-inner {
+                transform: scale(1.05);
+            }
+
+    .cat-img {
+        height: 240px;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .cat-img-inner {
+        width: 100%;
+        height: 100%;
+        transition: transform 0.5s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /*
+         * ──────────────────────────────────────────────────────────────────
+         *  CATEGORY IMAGES:
+         *  Replace the SVG illustrations below with real photos:
+         *
+         *  Option A – background-image:
+         *    .cat-skincare .cat-img-inner { background: url('/images/cat-skincare.jpg') center/cover; }
+         *    .cat-bodycare .cat-img-inner { background: url('/images/cat-bodycare.jpg') center/cover; }
+         *    .cat-haircare .cat-img-inner { background: url('/images/cat-haircare.jpg') center/cover; }
+         *
+         *  Option B – <img> tag inside .cat-img:
+         *    <div class="cat-img"><img src="~/images/cat-skincare.jpg" alt="Skin Care" /></div>
+         *
+         *  Place images in wwwroot/images/
+         * ──────────────────────────────────────────────────────────────────
+         */
+
+    /* Category gradient backgrounds (placeholders until real images added) */
+    .cat-skincare .cat-img-inner {
+        background: linear-gradient(155deg, #EDD9C4 0%, #C4785A 100%);
+    }
+
+    .cat-bodycare .cat-img-inner {
+        background: linear-gradient(155deg, #D4E0D4 0%, #6B8F71 100%);
+    }
+
+    .cat-haircare .cat-img-inner {
+        background: linear-gradient(155deg, #E8E0D0 0%, #9C836A 100%);
+    }
+
+    .cat-info {
+        padding: 22px 22px 20px;
+    }
+
+    .cat-name {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--bark);
+        margin-bottom: 6px;
+    }
+
+    .cat-explore {
+        font-size: 0.82rem;
+        font-weight: 700;
+        color: var(--terra);
+    }
+
+    .cat-card:hover .cat-explore {
+        text-decoration: underline;
+    }
+
+    /* ══ FEATURED PRODUCTS ══ */
+    .products-section {
+        background: var(--bg);
+    }
+
+    .products-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .product-card {
+        background: var(--surface);
+        border-radius: 18px;
+        overflow: hidden;
+        border: 1.5px solid var(--border);
+        text-decoration: none;
+        color: inherit;
+        display: block;
+        transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s;
+        box-shadow: 0 2px 10px rgba(61,43,31,0.06);
+    }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(61,43,31,0.12);
+            border-color: var(--terra-lt);
+        }
+
+            .product-card:hover .prod-img-inner {
+                transform: scale(1.04);
+            }
+
+    .prod-img {
+        height: 200px;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .prod-img-inner {
+        width: 100%;
+        height: 100%;
+        transition: transform 0.4s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    .prod-img:nth-child(1) .prod-img-inner,
+    .product-card:nth-child(1) .prod-img-inner {
+        background: linear-gradient(135deg, #EDD9C4, rgba(196,120,90,0.4));
+    }
+
+    .product-card:nth-child(2) .prod-img-inner {
+        background: linear-gradient(135deg, #D4E0D4, rgba(107,143,113,0.4));
+    }
+
+    .product-card:nth-child(3) .prod-img-inner {
+        background: linear-gradient(135deg, #E8E0D0, rgba(156,131,106,0.4));
+    }
+
+    .product-card:nth-child(4) .prod-img-inner {
+        background: linear-gradient(135deg, #F0E8D8, rgba(125,90,60,0.4));
+    }
+
+    .prod-badge {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        background: var(--terra);
+        color: #FFF9F4;
+        font-size: 0.62rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 4px 10px;
+        border-radius: 20px;
+    }
+
+    .prod-info {
+        padding: 18px 18px 20px;
+    }
+
+    .prod-cat {
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--terra);
+        margin-bottom: 5px;
+    }
+
+    .prod-name {
+        font-family: 'Playfair Display', serif;
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--bark);
+        margin-bottom: 6px;
+        line-height: 1.3;
+    }
+
+    .prod-stars {
+        display: flex;
+        gap: 2px;
+        margin-bottom: 14px;
+    }
+
+    .star {
+        color: var(--terra);
+        font-size: 0.78rem;
+    }
+
+    .star0 {
+        color: var(--border);
+        font-size: 0.78rem;
+    }
+
+    .prod-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .prod-price {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--bark);
+    }
+
+        .prod-price span {
+            font-size: 0.72rem;
+            font-weight: 300;
+            color: var(--muted);
+            font-family: 'Nunito', sans-serif;
+        }
+
+    .btn-cart {
+        background: var(--terra-lt);
+        color: var(--bark);
+        font-family: 'Nunito', sans-serif;
+        font-size: 0.75rem;
+        font-weight: 700;
+        padding: 8px 16px;
+        border-radius: 50px;
+        border: none;
+        cursor: pointer;
+        transition: background 0.18s, transform 0.18s;
+    }
+
+        .btn-cart:hover {
+            background: var(--terra);
+            color: #FFF9F4;
+            transform: translateY(-1px);
+        }
+
+    /* ══ PHILOSOPHY BANNER ══ */
+    .philosophy {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        min-height: 420px;
+        overflow: hidden;
+    }
+
+    /*
+         * ──────────────────────────────────────────────────────────────────
+         *  PHILOSOPHY IMAGE:
+         *  Replace the gradient with a real photo:
+         *    .phil-visual { background: url('/images/philosophy.jpg') center/cover no-repeat; }
+         * ──────────────────────────────────────────────────────────────────
+         */
+    .phil-visual {
+        background: radial-gradient(ellipse at 30% 40%, rgba(245,240,220,0.3) 0%, transparent 60%), linear-gradient(155deg, #C8D8C0 0%, #6B8F71 45%, #2D5233 100%);
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .phil-text {
+        background: #EDE3D6;
+        padding: 72px 64px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .phil-label {
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--terra);
+        margin-bottom: 16px;
+    }
+
+    .phil-title {
+        font-family: 'Playfair Display', serif;
+        font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+        font-weight: 700;
+        color: var(--bark);
+        line-height: 1.2;
+        margin-bottom: 18px;
+    }
+
+    .phil-desc {
+        font-size: 0.92rem;
+        color: var(--muted);
+        font-weight: 300;
+        line-height: 1.8;
+        margin-bottom: 32px;
+        max-width: 400px;
+    }
+
+    /* ══ NEWSLETTER ══ */
+    .newsletter-section {
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+    }
+
+    .newsletter-inner {
+        max-width: 560px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+        .newsletter-inner .sec-title {
+            margin-bottom: 8px;
+        }
+
+        .newsletter-inner .sec-sub {
+            margin-bottom: 32px;
+        }
+
+    .newsletter-form {
+        display: flex;
+        background: var(--bg);
+        border: 1.5px solid var(--border);
+        border-radius: 50px;
+        overflow: hidden;
+        transition: border-color 0.2s;
+    }
+
+        .newsletter-form:focus-within {
+            border-color: var(--terra-lt);
+        }
+
+    .newsletter-input {
+        flex: 1;
+        background: transparent;
+        border: none;
+        padding: 14px 22px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 0.9rem;
+        color: var(--bark);
+        outline: none;
+    }
+
+        .newsletter-input::placeholder {
+            color: var(--muted);
+        }
+
+    .newsletter-btn {
+        background: var(--terra);
+        color: #FFF9F4;
+        font-family: 'Nunito', sans-serif;
+        font-size: 0.82rem;
+        font-weight: 700;
+        padding: 14px 26px;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: background 0.18s;
+        margin: 4px;
+    }
+
+        .newsletter-btn:hover {
+            background: var(--bark);
+        }
+
+    /* ══ RESPONSIVE ══ */
+    @@media (max-width: 1024px) {
+        .section {
+            padding: 64px 40px;
+        }
+
+        .products-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .feat-strip {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @@media (max-width: 768px) {
+        .hero {
+            grid-template-columns: 1fr;
+            min-height: auto;
+        }
+
+        .hero-visual {
+            height: 380px;
+        }
+
+        .hero-text {
+            padding: 60px 28px 48px;
+        }
+
+        .section {
+            padding: 52px 24px;
+        }
+
+        .cat-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .products-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .philosophy {
+            grid-template-columns: 1fr;
+        }
+
+        .phil-visual {
+            height: 260px;
+        }
+
+        .phil-text {
+            padding: 48px 28px;
+        }
+
+        .feat-strip {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .hero-trust {
+            gap: 14px;
         }
     }
 </style>
 
-<!-- Hero -->
+<!-- ════════════════════════════════════
+     HERO
+     ════════════════════════════════════ -->
 <section class="hero">
-    <div class="hero-inner">
 
-        <div class="logo-mark">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
-                <path stroke-linecap="round" stroke-linejoin="round"
-                      d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+    <!-- Left: Text content -->
+    <div class="hero-text">
+        <span class="hero-badge">🌿 100% Natural Skincare</span>
+
+        <h1 class="hero-title">
+            Nourish Your Skin<br />
+            With Nature
+        </h1>
+
+        <p class="hero-desc">
+            Discover warm botanical skincare products crafted with organic
+            ingredients to hydrate, protect, and glow naturally.
+        </p>
+
+        <div class="hero-btns">
+            <!--
+                ENDPOINT → ProductController > Index
+                Leads to the full product listing / shop page
+            -->
+            <a asp-controller="Product" asp-action="Index" class="btn-primary">Shop Now</a>
+
+            <!--
+                ENDPOINT → HomeController > About
+                Leads to the About / Our Story page
+            -->
+            <a asp-controller="Home" asp-action="About" class="btn-outline">Learn More</a>
+        </div>
+
+        <div class="hero-trust">
+            <div class="trust-item">
+                <span class="trust-num">12K+</span>
+                <span class="trust-label">Happy customers</span>
+            </div>
+            <div class="trust-sep"></div>
+            <div class="trust-item">
+                <span class="trust-num">48</span>
+                <span class="trust-label">Natural ingredients</span>
+            </div>
+            <div class="trust-sep"></div>
+            <div class="trust-item">
+                <span class="trust-num">4.9★</span>
+                <span class="trust-label">Average rating</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right: Nature visual -->
+    <div class="hero-visual">
+        <div class="hero-bg"></div>
+
+        <!-- Bokeh light blobs -->
+        <div class="bokeh bk1"></div>
+        <div class="bokeh bk2"></div>
+        <div class="bokeh bk3"></div>
+
+        <!--
+            Decorative botanical SVG leaves.
+            REPLACE WITH REAL PHOTO: set .hero-bg { background: url('/images/hero.jpg') center/cover; }
+            and remove or reduce the opacity of the leaves SVG below.
+        -->
+        <svg class="hero-nature-svg" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice">
+            <ellipse cx="520" cy="60" rx="110" ry="52" fill="#3A6B42" transform="rotate(-30 520 60)" />
+            <line x1="520" y1="60" x2="470" y2="140" stroke="#1A3D1F" stroke-width="2.5" />
+            <ellipse cx="70" cy="140" rx="85" ry="40" fill="#5C8C64" transform="rotate(28 70 140)" />
+            <line x1="70" y1="140" x2="110" y2="200" stroke="#2D5233" stroke-width="2" />
+            <ellipse cx="540" cy="600" rx="120" ry="55" fill="#3A6B42" transform="rotate(-18 540 600)" />
+            <line x1="540" y1="600" x2="480" y2="530" stroke="#1A3D1F" stroke-width="2.5" />
+            <ellipse cx="50" cy="560" rx="90" ry="42" fill="#6B9E72" transform="rotate(22 50 560)" />
+            <ellipse cx="290" cy="50" rx="50" ry="22" fill="#C4785A" transform="rotate(-8 290 50)" opacity="0.45" />
+            <ellipse cx="160" cy="660" rx="65" ry="28" fill="#9C836A" transform="rotate(12 160 660)" opacity="0.35" />
+        </svg>
+
+        <!-- Illustrated product bottle (floating) -->
+        <div class="hero-bottle">
+            <svg class="bottle-svg" width="260" height="400" viewBox="0 0 260 400" fill="none">
+                <!-- Drop shadow -->
+                <ellipse cx="130" cy="388" rx="65" ry="9" fill="rgba(30,15,5,0.16)" />
+                <!-- Bottle body -->
+                <rect x="72" y="92" width="116" height="252" rx="22" fill="url(#hbGrad)" />
+                <!-- Cap -->
+                <rect x="88" y="64" width="84" height="36" rx="10" fill="url(#hcGrad)" />
+                <rect x="100" y="55" width="60" height="16" rx="5" fill="#6B3F24" />
+                <!-- Label -->
+                <rect x="84" y="132" width="92" height="154" rx="12" fill="rgba(253,250,246,0.16)" />
+                <!-- Label lines -->
+                <rect x="100" y="150" width="60" height="3" rx="1.5" fill="rgba(253,250,246,0.68)" />
+                <rect x="106" y="160" width="48" height="2" rx="1" fill="rgba(253,250,246,0.42)" />
+                <!-- Leaf on label -->
+                <ellipse cx="130" cy="192" rx="20" ry="28" fill="none" stroke="rgba(253,250,246,0.50)" stroke-width="1.5" />
+                <line x1="130" y1="165" x2="130" y2="218" stroke="rgba(253,250,246,0.38)" stroke-width="1" stroke-dasharray="3 3" />
+                <line x1="130" y1="188" x2="112" y2="202" stroke="rgba(253,250,246,0.28)" stroke-width="1" />
+                <line x1="130" y1="198" x2="148" y2="208" stroke="rgba(253,250,246,0.28)" stroke-width="1" />
+                <!-- Brand text lines -->
+                <rect x="108" y="232" width="44" height="3" rx="1.5" fill="rgba(253,250,246,0.62)" />
+                <rect x="114" y="242" width="32" height="2" rx="1" fill="rgba(253,250,246,0.38)" />
+                <rect x="110" y="252" width="40" height="2" rx="1" fill="rgba(253,250,246,0.30)" />
+                <!-- Sheen -->
+                <rect x="80" y="102" width="14" height="195" rx="7" fill="url(#hSheen)" opacity="0.32" />
+                <!-- Floating leaves -->
+                <g style="animation:floatLeaf 7s ease-in-out infinite;">
+                    <ellipse cx="48" cy="180" rx="26" ry="12" fill="#6B9E72" transform="rotate(-28 48 180)" opacity="0.85" />
+                    <line x1="48" y1="180" x2="62" y2="204" stroke="#3A6B42" stroke-width="1.2" />
+                </g>
+                <g style="animation:floatLeaf 8s 1.2s ease-in-out infinite;">
+                    <ellipse cx="216" cy="220" rx="30" ry="13" fill="#6B9E72" transform="rotate(22 216 220)" opacity="0.75" />
+                    <line x1="216" y1="220" x2="198" y2="244" stroke="#3A6B42" stroke-width="1.2" />
+                </g>
+                <g style="animation:floatLeaf 6s 2s ease-in-out infinite;">
+                    <ellipse cx="42" cy="300" rx="20" ry="9" fill="#C4785A" transform="rotate(14 42 300)" opacity="0.65" />
+                </g>
+                <!-- Petal dots -->
+                <circle cx="56" cy="260" r="5" fill="#E8C9B0" opacity="0.65" />
+                <circle cx="212" cy="305" r="4" fill="#E8C9B0" opacity="0.55" />
+                <circle cx="70" cy="140" r="3" fill="#FDFAF6" opacity="0.45" />
+                <defs>
+                    <linearGradient id="hbGrad" x1="72" y1="92" x2="188" y2="344" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#C4875A" />
+                        <stop offset="55%" stop-color="#8C4A28" />
+                        <stop offset="100%" stop-color="#5C2E10" />
+                    </linearGradient>
+                    <linearGradient id="hcGrad" x1="88" y1="64" x2="172" y2="100" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#9C6040" />
+                        <stop offset="100%" stop-color="#6B3F24" />
+                    </linearGradient>
+                    <linearGradient id="hSheen" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+                        <stop offset="0%" stop-color="#FDFAF6" />
+                        <stop offset="100%" stop-color="#FDFAF6" stop-opacity="0" />
+                    </linearGradient>
+                </defs>
             </svg>
         </div>
 
-        <div class="hero-badge">
-            <span></span> Now live &amp; open for orders
+        <!-- Rating badge -->
+        <div class="hero-card hero-card-rating">
+            <div class="big">★ 4.9</div>
+            <div class="sm">12K REVIEWS</div>
         </div>
 
-        <h1>
-            <span class="gradient-text">Your Store,<br />Reimagined.</span>
-        </h1>
-
-        <p>
-            A modern ecommerce platform built with ASP.NET Core.
-            Manage users, browse products, and track orders — all in one place.
-        </p>
-
-        <div class="hero-ctas">
-            <a asp-controller="User" asp-action="ShowAll" class="btn-primary">
+        <!-- Trust badge -->
+        <div class="hero-card hero-card-trust">
+            <div class="trust-icon">
                 <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                    <path stroke-linecap="round" d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
-                    <circle cx="9" cy="7" r="4" />
-                    <path stroke-linecap="round" d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+                    <path stroke-linecap="round" d="M5 13l4 4L19 7" />
                 </svg>
-                Manage Users
-            </a>
-            <a asp-controller="User" asp-action="AddUser" class="btn-secondary">
-                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                    <path stroke-linecap="round" d="M12 4v16m8-8H4" />
-                </svg>
-                Add New User
-            </a>
+            </div>
+            <div>
+                <div class="tt">Dermatologist Tested</div>
+                <div class="ts">Safe for all skin types</div>
+            </div>
         </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════
+     TICKER RIBBON
+     ════════════════════════════════════ -->
+<div class="ticker">
+    <div class="ticker-track">
+        @for (int i = 0; i < 2; i++)
+        {
+            <span class="ticker-item"><span class="ticker-dot"></span>Free Shipping over $50</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>100% Natural Ingredients</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Cruelty Free &amp; Vegan</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Dermatologist Approved</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>30-Day Returns</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Eco-Friendly Packaging</span>
+        }
+    </div>
+</div>
+
+<!-- ════════════════════════════════════
+     FEATURES STRIP
+     ════════════════════════════════════ -->
+<div class="feat-strip">
+    <div class="feat-strip-item">
+        <div class="feat-icon">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8" />
+            </svg>
+        </div>
+        <div><div class="feat-title">Free Shipping</div><div class="feat-sub">On orders over $50</div></div>
+    </div>
+    <div class="feat-strip-item">
+        <div class="feat-icon">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+        </div>
+        <div><div class="feat-title">Certified Natural</div><div class="feat-sub">100% botanical</div></div>
+    </div>
+    <div class="feat-strip-item">
+        <div class="feat-icon">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+        </div>
+        <div><div class="feat-title">30-Day Returns</div><div class="feat-sub">Hassle-free guarantee</div></div>
+    </div>
+    <div class="feat-strip-item">
+        <div class="feat-icon">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+        </div>
+        <div><div class="feat-title">Cruelty Free</div><div class="feat-sub">Never tested on animals</div></div>
+    </div>
+</div>
+
+<!-- ════════════════════════════════════
+     SHOP BY CATEGORY
+     ════════════════════════════════════
+     ENDPOINT for each card → ProductController > Index
+     with asp-route-category filter
+     ════════════════════════════════════ -->
+<section class="section section-center">
+    <h2 class="sec-title">Shop By Category</h2>
+    <p class="sec-sub">Clean beauty inspired by earth and nature.</p>
+
+    <div class="cat-grid">
+
+        <!--
+            ENDPOINT → ProductController > Index?category=skincare
+            When you build ProductController, add:
+              public IActionResult Index(string category = null)
+              and filter products by category
+        -->
+        <a asp-controller="Cateogry" asp-action="CategoryInfo" asp-route-category="skincare" class="cat-card cat-skincare">
+            <div class="cat-img">
+                <div class="cat-img-inner">
+                    <!--
+                        REPLACE WITH REAL IMAGE:
+                        <img src="~/images/cat-skincare.jpg" alt="Skin Care" style="width:100%;height:100%;object-fit:cover;" />
+                    -->
+                    <!-- Placeholder illustrated jar -->
+                    <svg width="100" height="110" viewBox="0 0 100 110" fill="none" style="opacity:0.75;">
+                        <ellipse cx="50" cy="100" rx="38" ry="8" fill="rgba(50,20,5,0.15)" />
+                        <rect x="12" y="40" width="76" height="56" rx="14" fill="url(#csk1)" />
+                        <ellipse cx="50" cy="40" rx="38" ry="12" fill="#C4875A" />
+                        <ellipse cx="50" cy="28" rx="28" ry="9" fill="#A0622A" />
+                        <rect x="22" y="52" width="56" height="32" rx="8" fill="rgba(253,250,246,0.12)" />
+                        <ellipse cx="50" cy="68" rx="14" ry="10" stroke="rgba(253,250,246,0.45)" stroke-width="1.2" fill="none" />
+                        <defs>
+                            <linearGradient id="csk1" x1="12" y1="40" x2="88" y2="96" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#D4956A" />
+                                <stop offset="100%" stop-color="#7D4A22" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+            <div class="cat-info">
+                <div class="cat-name">Skin Care</div>
+                <div class="cat-explore">Explore →</div>
+            </div>
+        </a>
+
+        <!--
+            ENDPOINT → ProductController > Index?category=bodycare
+        -->
+        <a asp-controller="Cateogry" asp-action="CategoryInfo" asp-route-category="bodycare" class="cat-card cat-bodycare">
+            <div class="cat-img">
+                <div class="cat-img-inner">
+                    <!--
+                        REPLACE WITH REAL IMAGE:
+                        <img src="~/images/cat-bodycare.jpg" alt="Body Care" style="width:100%;height:100%;object-fit:cover;" />
+                    -->
+                    <svg width="90" height="110" viewBox="0 0 90 110" fill="none" style="opacity:0.75;">
+                        <ellipse cx="45" cy="102" rx="32" ry="7" fill="rgba(20,50,25,0.18)" />
+                        <rect x="20" y="22" width="50" height="76" rx="10" fill="url(#cbc1)" />
+                        <rect x="26" y="10" width="38" height="18" rx="6" fill="#4A7A50" />
+                        <rect x="30" y="4" width="30" height="10" rx="4" fill="#2D5233" />
+                        <rect x="22" y="40" width="46" height="46" rx="8" fill="rgba(253,250,246,0.12)" />
+                        <ellipse cx="45" cy="62" rx="12" ry="15" stroke="rgba(253,250,246,0.45)" stroke-width="1.2" fill="none" />
+                        <line x1="45" y1="47" x2="45" y2="77" stroke="rgba(253,250,246,0.3)" stroke-width="1" />
+                        <defs>
+                            <linearGradient id="cbc1" x1="20" y1="22" x2="70" y2="98" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#7AAE80" />
+                                <stop offset="100%" stop-color="#2D5233" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+            <div class="cat-info">
+                <div class="cat-name">Body Care</div>
+                <div class="cat-explore">Explore →</div>
+            </div>
+        </a>
+
+        <!--
+            ENDPOINT → ProductController > Index?category=haircare
+        -->
+        <a asp-controller="Cateogry" asp-action="CategoryInfo" asp-route-category="haircare" class="cat-card cat-haircare">
+            <div class="cat-img">
+                <div class="cat-img-inner">
+                    <!--
+                        REPLACE WITH REAL IMAGE:
+                        <img src="~/images/cat-haircare.jpg" alt="Hair Care" style="width:100%;height:100%;object-fit:cover;" />
+                    -->
+                    <svg width="80" height="110" viewBox="0 0 80 110" fill="none" style="opacity:0.75;">
+                        <ellipse cx="40" cy="103" rx="30" ry="6" fill="rgba(50,30,10,0.15)" />
+                        <rect x="14" y="28" width="52" height="72" rx="12" fill="url(#chc1)" />
+                        <rect x="22" y="16" width="36" height="18" rx="6" fill="#9C836A" />
+                        <rect x="28" y="8" width="24" height="12" rx="4" fill="#7D5A3C" />
+                        <rect x="18" y="46" width="44" height="42" rx="8" fill="rgba(253,250,246,0.12)" />
+                        <ellipse cx="40" cy="66" rx="12" ry="14" stroke="rgba(253,250,246,0.45)" stroke-width="1.2" fill="none" />
+                        <line x1="40" y1="52" x2="40" y2="80" stroke="rgba(253,250,246,0.30)" stroke-width="1" />
+                        <line x1="32" y1="63" x2="48" y2="70" stroke="rgba(253,250,246,0.22)" stroke-width="1" />
+                        <defs>
+                            <linearGradient id="chc1" x1="14" y1="28" x2="66" y2="100" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#C4A882" />
+                                <stop offset="100%" stop-color="#7D5A3C" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+            <div class="cat-info">
+                <div class="cat-name">Hair Care</div>
+                <div class="cat-explore">Explore →</div>
+            </div>
+        </a>
 
     </div>
 </section>
 
-<!-- Feature cards -->
-<section class="features">
+<!-- ════════════════════════════════════
+     FEATURED PRODUCTS
+     ════════════════════════════════════
+     ENDPOINT: each card → ProductController > Details/{id}
+     ENDPOINT: "Add to Cart" button → CartController > Add (POST)
+     ENDPOINT: "View all" → ProductController > Index
+     ════════════════════════════════════ -->
+<section class="section products-section section-center">
+    <h2 class="sec-title">Featured Products</h2>
+    <p class="sec-sub">Best sellers loved by nature skincare enthusiasts.</p>
 
-    <div class="feat-card">
-        <div class="feat-icon">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                <path stroke-linecap="round" d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path stroke-linecap="round" d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
-            </svg>
-        </div>
-        <h3>User Management</h3>
-        <p>Add, update, and remove users with full CRUD support across a clean 3-layer architecture.</p>
+    <div class="products-grid">
+
+       
+        <!-- Static placeholder card 1 -->
+        <a asp-controller="Product" asp-action="Details" asp-route-id="1" class="product-card">
+            <div class="prod-img">
+                <div class="prod-img-inner">
+                    <svg width="80" height="120" viewBox="0 0 80 120" fill="none" style="opacity:0.8;">
+                        <rect x="15" y="24" width="50" height="84" rx="10" fill="url(#pp1)" />
+                        <rect x="22" y="12" width="36" height="18" rx="5" fill="#8C4A28" />
+                        <rect x="28" y="6" width="24" height="10" rx="3" fill="#6B3F24" />
+                        <ellipse cx="40" cy="64" rx="12" ry="14" stroke="rgba(253,250,246,0.45)" stroke-width="1" fill="none" />
+                        <defs>
+                            <linearGradient id="pp1" x1="15" y1="24" x2="65" y2="108" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#C4875A" />
+                                <stop offset="100%" stop-color="#5C2E10" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="prod-badge">Bestseller</span>
+            </div>
+            <div class="prod-info">
+                <div class="prod-cat">Moisturizer</div>
+                <div class="prod-name">Botanical Glow Cream</div>
+                <div class="prod-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+                <div class="prod-footer">
+                    <div class="prod-price">$28<span> USD</span></div>
+                    <!--
+                        ENDPOINT → CartController > Add (POST)
+                        Wire up: asp-controller="Cart" asp-action="Add" asp-route-id="1"
+                    -->
+                    <button class="btn-cart">Add To Cart</button>
+                </div>
+            </div>
+        </a>
+
+        <!-- Static placeholder card 2 -->
+        <a asp-controller="Product" asp-action="Details" asp-route-id="2" class="product-card">
+            <div class="prod-img">
+                <div class="prod-img-inner">
+                    <svg width="60" height="120" viewBox="0 0 60 120" fill="none" style="opacity:0.8;">
+                        <rect x="12" y="20" width="36" height="88" rx="8" fill="url(#pp2)" />
+                        <rect x="16" y="10" width="28" height="16" rx="5" fill="#4A7A50" />
+                        <rect x="19" y="4" width="22" height="10" rx="3" fill="#2D5233" />
+                        <ellipse cx="30" cy="62" rx="9" ry="12" stroke="rgba(253,250,246,0.45)" stroke-width="1" fill="none" />
+                        <defs>
+                            <linearGradient id="pp2" x1="12" y1="20" x2="48" y2="108" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#7AAE80" />
+                                <stop offset="100%" stop-color="#2D5233" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="prod-badge" style="background:var(--green);">New</span>
+            </div>
+            <div class="prod-info">
+                <div class="prod-cat">Serum</div>
+                <div class="prod-name">Botanical Glow Cream</div>
+                <div class="prod-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star0">★</span></div>
+                <div class="prod-footer">
+                    <div class="prod-price">$28<span> USD</span></div>
+                    <button class="btn-cart">Add To Cart</button>
+                </div>
+            </div>
+        </a>
+
+        <!-- Static placeholder card 3 -->
+        <a asp-controller="Product" asp-action="Details" asp-route-id="3" class="product-card">
+            <div class="prod-img">
+                <div class="prod-img-inner">
+                    <svg width="100" height="100" viewBox="0 0 100 100" fill="none" style="opacity:0.8;">
+                        <ellipse cx="50" cy="50" rx="42" ry="36" fill="url(#pp3)" />
+                        <ellipse cx="50" cy="50" rx="30" ry="24" fill="rgba(253,250,246,0.12)" />
+                        <ellipse cx="50" cy="28" rx="22" ry="7" fill="#9C6040" />
+                        <ellipse cx="50" cy="52" rx="13" ry="15" stroke="rgba(253,250,246,0.42)" stroke-width="1.2" fill="none" />
+                        <defs>
+                            <linearGradient id="pp3" x1="8" y1="14" x2="92" y2="86" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#D4A882" />
+                                <stop offset="100%" stop-color="#8C4A28" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="prod-badge">Top Rated</span>
+            </div>
+            <div class="prod-info">
+                <div class="prod-cat">Cleanser</div>
+                <div class="prod-name">Botanical Glow Cream</div>
+                <div class="prod-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+                <div class="prod-footer">
+                    <div class="prod-price">$28<span> USD</span></div>
+                    <button class="btn-cart">Add To Cart</button>
+                </div>
+            </div>
+        </a>
+
+        <!-- Static placeholder card 4 -->
+        <a asp-controller="Product" asp-action="Details" asp-route-id="4" class="product-card">
+            <div class="prod-img">
+                <div class="prod-img-inner">
+                    <svg width="60" height="120" viewBox="0 0 60 120" fill="none" style="opacity:0.8;">
+                        <rect x="10" y="22" width="40" height="86" rx="9" fill="url(#pp4)" />
+                        <rect x="14" y="12" width="32" height="16" rx="5" fill="#B58A6E" />
+                        <rect x="18" y="5" width="24" height="10" rx="3" fill="#9C836A" />
+                        <ellipse cx="30" cy="62" rx="10" ry="13" stroke="rgba(253,250,246,0.42)" stroke-width="1" fill="none" />
+                        <defs>
+                            <linearGradient id="pp4" x1="10" y1="22" x2="50" y2="108" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#C4A882" />
+                                <stop offset="100%" stop-color="#7D5A3C" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+            <div class="prod-info">
+                <div class="prod-cat">Hair Care</div>
+                <div class="prod-name">Botanical Glow Cream</div>
+                <div class="prod-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star0">★</span></div>
+                <div class="prod-footer">
+                    <div class="prod-price">$28<span> USD</span></div>
+                    <button class="btn-cart">Add To Cart</button>
+                </div>
+            </div>
+        </a>
+
     </div>
 
-    <div class="feat-card">
-        <div class="feat-icon">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                <path stroke-linecap="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
-            </svg>
-        </div>
-        <h3>Order Tracking</h3>
-        <p>Each user account is linked to their full order history for end-to-end visibility.</p>
+    <div style="margin-top:40px;">
+        <!--
+            ENDPOINT → ProductController > Index (full shop)
+        -->
+        <a asp-controller="Product" asp-action="Index" class="btn-outline">View All Products →</a>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════
+     PHILOSOPHY BANNER
+     ════════════════════════════════════
+     ENDPOINT: button → HomeController > About
+     ════════════════════════════════════ -->
+<div class="philosophy">
+
+    <div class="phil-visual">
+        <!--
+            REPLACE WITH REAL PHOTO:
+            .phil-visual { background: url('/images/philosophy.jpg') center/cover; }
+        -->
+        <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.35;" viewBox="0 0 500 420" preserveAspectRatio="xMidYMid slice">
+            <ellipse cx="80" cy="90" rx="120" ry="55" fill="#2D5233" transform="rotate(-18 80 90)" />
+            <ellipse cx="420" cy="70" rx="100" ry="48" fill="#3A6B42" transform="rotate(14 420 70)" />
+            <ellipse cx="50" cy="360" rx="130" ry="58" fill="#4A7A50" transform="rotate(24 50 360)" />
+            <ellipse cx="450" cy="380" rx="110" ry="50" fill="#2D5233" transform="rotate(-14 450 380)" />
+            <line x1="80" y1="90" x2="120" y2="180" stroke="#1A3D1F" stroke-width="3" />
+            <line x1="50" y1="360" x2="100" y2="265" stroke="#1A3D1F" stroke-width="3" />
+        </svg>
+        <!-- Floating nature jar -->
+        <svg width="160" height="160" viewBox="0 0 160 160" fill="none" style="position:relative;z-index:2;filter:drop-shadow(0 18px 36px rgba(20,60,25,0.4));animation:floatUp 5s 1s ease-in-out infinite;">
+            <ellipse cx="80" cy="148" rx="50" ry="8" fill="rgba(20,60,25,0.25)" />
+            <rect x="24" y="64" width="112" height="76" rx="14" fill="url(#pjGrad)" />
+            <ellipse cx="80" cy="64" rx="56" ry="15" fill="#5A8C60" />
+            <ellipse cx="80" cy="50" rx="42" ry="13" fill="#4A7A50" />
+            <rect x="38" y="38" width="84" height="15" rx="5" fill="#3A6B42" />
+            <ellipse cx="80" cy="102" rx="20" ry="15" stroke="rgba(253,250,246,0.40)" stroke-width="1.5" fill="none" />
+            <line x1="80" y1="88" x2="80" y2="118" stroke="rgba(253,250,246,0.28)" stroke-width="1" />
+            <ellipse cx="62" cy="50" rx="11" ry="5" fill="rgba(253,250,246,0.18)" transform="rotate(-10 62 50)" />
+            <defs>
+                <linearGradient id="pjGrad" x1="24" y1="64" x2="136" y2="140" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#6B9E72" />
+                    <stop offset="100%" stop-color="#2D5233" />
+                </linearGradient>
+            </defs>
+        </svg>
     </div>
 
-    <div class="feat-card">
-        <div class="feat-icon">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-                <path stroke-linecap="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
-            </svg>
-        </div>
-        <h3>Secure Auth</h3>
-        <p>Passwords hashed with BCrypt. Built-in model validation keeps data safe at every layer.</p>
+    <div class="phil-text">
+        <div class="phil-label">Our Philosophy</div>
+        <h2 class="phil-title">Beauty Rooted In Nature</h2>
+        <p class="phil-desc">
+            We believe skincare should feel warm, calming, and pure.
+            Every formula is inspired by natural herbs, oils, and earth-based
+            ingredients that nurture your skin gently.
+        </p>
+        <!--
+            ENDPOINT → HomeController > About
+            Create a simple About action + view to tell the brand story
+        -->
+        <a asp-controller="Home" asp-action="About" class="btn-primary" style="align-self:flex-start;">Read Our Story</a>
     </div>
 
+</div>
+
+<!-- ════════════════════════════════════
+     NEWSLETTER
+     ════════════════════════════════════
+     ENDPOINT → HomeController > Subscribe (POST)
+     ════════════════════════════════════ -->
+<section class="section newsletter-section section-center">
+    <div class="newsletter-inner">
+        <h2 class="sec-title">Join Our Natural Beauty Community</h2>
+        <p class="sec-sub">Get skincare tips, exclusive offers, and wellness inspiration.</p>
+
+        <!--
+            ENDPOINT → HomeController > Subscribe [HttpPost]
+            Action signature: public IActionResult Subscribe(string email)
+        -->
+        <form class="newsletter-form" asp-controller="Home" asp-action="Subscribe" method="post">
+            <input class="newsletter-input" type="email" name="email" placeholder="Enter your email" />
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+        </form>
+    </div>
 </section>

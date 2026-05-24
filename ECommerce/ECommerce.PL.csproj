@@ -18,4 +18,8 @@
     <ProjectReference Include="..\Ecommerce.DAL\Ecommerce.DAL.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="wwwroot\Images\" />
+  </ItemGroup>
+
 </Project>
