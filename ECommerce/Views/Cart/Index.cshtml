@@ -1,0 +1,172 @@
+﻿@model Ecommerce.BLL.Dtos.UserDTOs.CartDtos.CartViewDto
+
+@{
+    ViewData["Title"] = "My Cart";
+}
+
+<style>
+
+    .checkout-btn {
+    background: #8B6848;
+    color: #fff;
+    border: 1px solid #8B6848;
+    padding: 12px 32px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.checkout-btn:hover {
+    background: #6F4F35;
+    border-color: #6F4F35;
+}
+
+
+
+    .cart-wrapper {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+    .cart-wrapper h2 {
+        font-family: 'Playfair Display', serif;
+        color: #3D2B1F;
+        margin-bottom: 24px;
+    }
+
+    .cart-item {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        background: #FDFAF6;
+        border: 1px solid #E2D5C3;
+        border-radius: 12px;
+        padding: 16px;
+        margin-bottom: 14px;
+    }
+
+        .cart-item img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+    .cart-item-info {
+        flex: 1;
+    }
+
+        .cart-item-info h5 {
+            margin: 0 0 6px;
+            color: #3D2B1F;
+        }
+
+        .cart-item-info span {
+            color: #9C836A;
+            font-size: 0.9rem;
+        }
+
+    .qty-form {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+        .qty-form input[type="number"] {
+            width: 60px;
+            padding: 6px;
+            border: 1px solid #E2D5C3;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+    .btn-update {
+        background: #7D5A3C;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        padding: 6px 12px;
+        cursor: pointer;
+        font-size: 0.85rem;
+    }
+
+    .btn-remove {
+        background: transparent;
+        color: #b04a3f;
+        border: 1px solid #b04a3f;
+        border-radius: 6px;
+        padding: 6px 12px;
+        cursor: pointer;
+        font-size: 0.85rem;
+    }
+
+    .cart-total {
+        text-align: right;
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: #3D2B1F;
+        margin-top: 20px;
+    }
+
+    .empty-cart {
+        text-align: center;
+        color: #9C836A;
+        padding: 60px 0;
+    }
+</style>
+
+<div class="cart-wrapper">
+    <h2>My Cart</h2>
+
+    @if (!Model.Items.Any())
+    {
+        <div class="empty-cart">
+            <p>Your cart is empty.</p>
+            <a asp-controller="Home" asp-action="Index" class="btn-update">Continue Shopping</a>
+        </div>
+    }
+    else
+    {
+        foreach (var item in Model.Items)
+        {
+            <div class="cart-item">
+                <img src="@item.ImageUrl" alt="@item.ProductName" />
+
+                <div class="cart-item-info">
+                    <h5>@item.ProductName</h5>
+                    <span>@item.Price.ToString("C") each</span>
+                </div>
+
+                <form asp-controller="Cart" asp-action="UpdateQuantity" method="post" class="qty-form">
+                    <input type="hidden" name="cartItemId" value="@item.CartItemId" />
+                    <input type="number" name="quantity" value="@item.Quantity" min="1" />
+                    <button type="submit" class="btn-update">Update</button>
+                </form>
+
+                <form asp-controller="Cart" asp-action="Remove" method="post">
+                    <input type="hidden" name="cartItemId" value="@item.CartItemId" />
+                    <button type="submit" class="btn-remove">Remove</button>
+                </form>
+            </div>
+        }
+
+        <div class="cart-total">
+            Total: @Model.TotalPrice.ToString("C")
+        </div>
+    }
+
+
+  <form asp-controller="Cart"
+      asp-action="Checkout"
+      method="post">
+
+    @Html.AntiForgeryToken()
+
+    <button type="submit" class="btn checkout-btn">
+        Checkout
+    </button>
+
+</form>
+</div>

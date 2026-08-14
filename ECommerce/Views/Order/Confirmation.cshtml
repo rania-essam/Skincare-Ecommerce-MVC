@@ -1,0 +1,181 @@
+﻿@model Ecommerce.DAL.Entities.Order
+
+@{
+    ViewData["Title"] = "Order Confirmation";
+}
+
+<div class="container py-5">
+
+    <!-- Success Message -->
+    <div class="text-center mb-5">
+        <div class="display-4 mb-3">🎉</div>
+
+        <h2 class="fw-bold">Order Confirmed!</h2>
+
+        <p class="text-muted">
+            Thank you for your order. Your order has been placed successfully.
+        </p>
+
+        <span class="badge bg-warning text-dark px-3 py-2">
+            Order #@Model.Id
+        </span>
+    </div>
+
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-9">
+
+            <!-- Order Card -->
+            <div class="card border-0 shadow-sm rounded-4">
+
+                <div class="card-body p-4">
+
+                    <!-- Header -->
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+
+                        <div>
+                            <h5 class="fw-bold mb-1">Order Summary</h5>
+
+                            <small class="text-muted">
+                                @Model.CreatedAt.ToString("dd MMM yyyy")
+                            </small>
+                        </div>
+
+                        <div class="text-end">
+
+                            <span class="badge bg-light text-dark border">
+                                @Model.OrderStatus
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Products -->
+                    @foreach (var item in Model.Items)
+                    {
+                        <div class="row align-items-center py-3 border-bottom">
+
+                            <!-- Product Image -->
+                            <div class="col-3 col-md-2">
+
+                                <img src="@item.Product.ImageUrl"
+                                     class="img-fluid rounded-3"
+                                     style="height: 80px; width: 80px; object-fit: cover;"
+                                     alt="@item.Product.Name" />
+
+                            </div>
+
+
+                            <!-- Product Info -->
+                            <div class="col-5 col-md-6">
+
+                                <h6 class="fw-semibold mb-1">
+                                    @item.Product.Name
+                                </h6>
+
+                                <small class="text-muted">
+                                    Quantity: @item.Quantity
+                                </small>
+
+                            </div>
+
+
+                            <!-- Price -->
+                            <div class="col-4 col-md-4 text-end">
+
+                                <div class="fw-bold">
+                                    @(item.Price * item.Quantity) EGP
+                                </div>
+
+                                <small class="text-muted">
+                                    @item.Price EGP × @item.Quantity
+                                </small>
+
+                            </div>
+
+                        </div>
+                    }
+
+
+                    <!-- Total -->
+                    <div class="row mt-4">
+
+                        <div class="col-7">
+                            <span class="text-muted">Total</span>
+                        </div>
+
+                        <div class="col-5 text-end">
+
+                            <h4 class="fw-bold mb-0">
+                                @Model.TotalPrice EGP
+                            </h4>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Status -->
+                    <div class="row mt-4 g-3">
+
+                        <div class="col-md-6">
+
+                            <div class="bg-light rounded-3 p-3">
+
+                                <small class="text-muted d-block">
+                                    Order Status
+                                </small>
+
+                                <strong>
+                                    @Model.OrderStatus
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-6">
+
+                            <div class="bg-light rounded-3 p-3">
+
+                                <small class="text-muted d-block">
+                                    Payment Status
+                                </small>
+
+                                <strong>
+                                    @Model.PaymentStatus
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Continue Shopping -->
+            <div class="text-center mt-4">
+
+                <a asp-controller="Home"
+                   asp-action="Index"
+                   class="btn btn-dark px-4 py-2 rounded-3">
+
+                    Continue Shopping
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

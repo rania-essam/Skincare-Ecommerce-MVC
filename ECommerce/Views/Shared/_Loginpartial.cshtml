@@ -1,0 +1,34 @@
+﻿@using Microsoft.AspNetCore.Identity;
+@using Ecommerce.DAL.Entities
+
+@inject SignInManager<ApplicationUser> _signInManager;
+
+   
+<ul class="d-flex align-items-center gap-3 list-unstyled mb-0">
+    @if (_signInManager.IsSignedIn(User))
+    {
+        <li class="nav-item">
+            <form asp-controller="Auth" asp-action="Logout" method="post" class="d-inline">
+                @Html.AntiForgeryToken()
+                <button type="submit" class="btn btn-link nav-link text-dark p-0">Logout</button>
+            </form>
+        </li>
+    }
+    else
+    {
+        <li>
+            <a asp-controller="Auth" asp-action="Login"
+               class="auth-btn-custom btn-login-outline">
+                Login
+            </a>
+        </li>
+        <li>
+            <a asp-controller="Auth" asp-action="Register"
+               class="auth-btn-custom btn-register-solid">
+                Register
+            </a>
+        </li>
+    }
+</ul>
+
+

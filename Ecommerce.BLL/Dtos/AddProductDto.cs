@@ -21,5 +21,11 @@ namespace Ecommerce.BLL.Dtos
         public string Brand { get; set; }
 
         public SkinType SkinType { get; set; }
+
+        public bool IsBestseller { get; set; }
+
+        public bool IsNew { get; set; }
+
+        public int CategoryId { get; set; }
     }
 }

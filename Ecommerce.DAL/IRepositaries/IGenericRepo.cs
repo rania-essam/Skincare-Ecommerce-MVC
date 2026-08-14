@@ -1,5 +1,7 @@
-﻿using System;
+﻿using Microsoft.EntityFrameworkCore;
+using System;
 using System.Collections.Generic;
+using System.Linq.Expressions;
 using System.Text;
 
 namespace Ecommerce.DAL.IRepositaries
@@ -17,6 +19,9 @@ namespace Ecommerce.DAL.IRepositaries
        
 
         Task SaveChangesAsync();
+
+
+        Task<T?> GetAsync(Expression<Func<T, bool>> predicate);
 
     }
 }

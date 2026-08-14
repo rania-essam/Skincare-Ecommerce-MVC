@@ -1,0 +1,107 @@
+﻿@model ECommerce.PL.ViewModels.ProductVMs.ProductDetailsViewModel
+
+@{
+    ViewData["Title"] = Model.Name + " - Details";
+}
+
+<div class="container my-4">
+
+    <div class="text-center mb-4">
+        <a asp-controller="Product" asp-action="Index" class="btn btn-outline-secondary rounded-pill px-4 py-2 shadow-sm">
+            <i class="bi bi-arrow-left me-2"></i> Back to Shop
+        </a>
+    </div>
+
+    <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm">
+        <div class="row g-4 g-lg-5 align-items-center">
+            
+            <div class="col-md-6 text-center">
+                <div class="position-relative overflow-hidden rounded-4 bg-light shadow-sm">
+                    <img src="@Model.ImageUrl" class="img-fluid w-100 object-fit-cover" style="max-height: 480px;" alt="@Model.Name">
+                    
+                    <div class="position-absolute top-0 start-0 p-3">
+                        @if (Model.IsBestseller)
+                        {
+                            <span class="badge bg-dark opacity-75 mb-1 d-block fs-6 px-3 py-2">Bestseller</span>
+                        }
+                        @if (Model.IsNew)
+                        {
+                            <span class="badge bg-success opacity-75 d-block fs-6 px-3 py-2">New</span>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <!-- تفاصيل المنتج -->
+            <div class="col-md-6">
+                <span class="text-uppercase text-muted fw-bold small tracking-wide">@Model.Brand</span>
+                <h1 class="fw-bold my-2" style="color: #2c3e50;">@Model.Name</h1>
+
+                <!-- التقييم -->
+                <div class="d-flex align-items-center mb-3">
+                    <div class="text-warning me-2 fs-5">
+                        @for (int i = 0; i < 5; i++)
+                        {
+                            <i class="bi bi-star-fill @(i < Math.Round(Model.Rating) ? "text-warning" : "text-muted opacity-25")"></i>
+                        }
+                    </div>
+                    <span class="fw-bold fs-6">@Model.Rating</span>
+                    <span class="text-muted ms-1">(@Model.ReviewCount reviews)</span>
+                </div>
+
+                <!-- السعر -->
+                <h2 class="text-primary fw-bold display-6 mb-3">$@Model.Price</h2>
+
+        <div style="display: flex; gap: 20px; margin-top: 20px;">
+    <a asp-controller="Product" asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-secondary">Edit Product</a>
+
+    <form asp-controller="Product" asp-action="Delete" asp-route-id="@Model.Id" method="post"
+          onsubmit="return confirm('Are you sure you want to delete this product?');">
+        <button type="submit" class="btn btn-danger">Delete Product</button>
+
+
+
+    </form>
+
+
+</div>
+
+                <!-- الوصف -->
+                <p class="text-muted lead fs-6 mb-4" style="line-height: 1.7;">
+                    @Model.Description
+                </p>
+
+                <hr class="my-4 text-muted opacity-25" />
+
+                <!-- نوع البشرة والتوافر -->
+                <div class="mb-4">
+                    <p class="mb-2"><strong>Skin Type:</strong> <span class="badge bg-light text-dark border px-2 py-1 ms-1">@Model.SkinType</span></p>
+                    <p class="mb-0">
+                        <strong>Availability:</strong> 
+                        @if (Model.StockQuantity > 0)
+                        {
+                            <span class="text-success fw-bold ms-1">In Stock (@Model.StockQuantity left)</span>
+                        }
+                        else
+                        {
+                            <span class="text-danger fw-bold ms-1">Out of Stock</span>
+                        }
+                    </p>
+                </div>
+
+           <form asp-controller="Wishlist" asp-action="Add" method="post" style="display:inline;">
+    <input type="hidden" name="productId" value="@Model.Id" />
+    <button type="submit" class="btn btn-outline-secondary rounded-pill">♡ Add to Wishlist</button>
+</form>
+
+
+    <form asp-controller="Cart" asp-action="Add" method="post" style="display:flex; align-items:center; gap:10px; margin-top:15px;">
+    <input type="hidden" name="productId" value="@Model.Id" />
+    <input type="number" name="quantity" value="1" min="1" style="width:60px; padding:6px; border:1px solid #E2D5C3; border-radius:6px;" />
+    <button type="submit" class="btn-terra" style="padding:10px 20px; border:none; border-radius:8px; background-color:#7D5A3C; color:#fff; cursor:pointer;">Add to Cart</button>
+   </form>
+   </div>
+
+        </div>
+    </div>
+</div>

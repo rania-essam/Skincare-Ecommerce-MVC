@@ -37,21 +37,15 @@ namespace ECommerce.PL.Controllers
 
      
 
-        [HttpPost] // to send the data to the server
+        [HttpPost] 
 
-        public async Task<IActionResult> Register(CreateAccountVM accountVM)
+        public async Task<IActionResult> Register(RegisterVM accountVM)
         {
             try
             {
-
-                if (!ModelState.IsValid)
-                {
-                    return View(accountVM);
-                }
-
                 ApplicationUser user = new ApplicationUser()
                 {
-                    UserName = accountVM.FullName,
+                    UserName = accountVM.Email,
                     Email = accountVM.Email
              
                 };
@@ -60,24 +54,19 @@ namespace ECommerce.PL.Controllers
 
                 if (result.Succeeded)
                 {
-                    if (user.UserName == "admin")
-                    {
-                        await _userManager.AddToRoleAsync(user, "Admin"); // 👈 default role
-                    }
-                    else await _userManager.AddToRoleAsync(user, "User"); // 👈 default role
+                    
+                    await _userManager.AddToRoleAsync(user, "User");
+
                     await _signInManager.SignInAsync(user, isPersistent: false);
                     return RedirectToAction("Index", "Home");
                 }
-                else
-                {
 
-                    foreach (var error in result.Errors)
-                    {
-                        // This attaches the errors to the view context
-                        ModelState.AddModelError(string.Empty, error.Description);
-                    }
+                foreach (var error in result.Errors)
+                {
+                    ModelState.AddModelError(string.Empty, error.Description);
                 }
-                return RedirectToAction("Index", "Home");
+
+                return View(accountVM);
 
             }
             catch (Exception ex)
@@ -101,17 +90,30 @@ namespace ECommerce.PL.Controllers
         [HttpPost]
         public async Task<IActionResult>  Login(LoginVM _login)
         {
-           var res= await _signInManager.PasswordSignInAsync(_login.Email,_login.Password,false,false);
-          
+            if (!ModelState.IsValid)
+            {
+                return View(_login);
+            }
+            var user = await _userManager.FindByEmailAsync(_login.Email);
+            if (user != null)
+            {
+                var res = await _signInManager.PasswordSignInAsync(user.UserName, _login.Password, _login.RememberMe, false);
+                if (res.Succeeded) return RedirectToAction("Index", "Home");
+            }
 
-            //if (res.Succeeded)
-            //{
-                
 
-            //}
-            //else ModelState.AddModelError("", "Invalid login attempt");
+            ModelState.AddModelError("", "Invalid login attempt");
 
-            //return Ok(res.Succeeded);
+            return View(_login);
+
+        }
+
+
+        [HttpPost]
+        public async Task<IActionResult> Logout()
+        {
+            await _signInManager.SignOutAsync();
+
             return RedirectToAction("Index", "Home");
         }
 

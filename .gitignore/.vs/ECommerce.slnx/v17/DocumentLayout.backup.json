@@ -1,0 +1,1184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\ITI\\MVC\\ECommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\services\\admindashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\admindashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\dtos\\admindashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\dtos\\admindashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\dtos\\admindtos\\orderstatuschartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\dtos\\admindtos\\orderstatuschartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\dtos\\admindtos\\saleschartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\dtos\\admindtos\\saleschartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\repositaries\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\repositaries\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\order\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\order\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\repositaries\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\repositaries\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\irepositaries\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\irepositaries\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\irepositaries\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\irepositaries\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\migrations\\20260812192221_add-paymentstatus-orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260812192221_add-paymentstatus-orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\iservices\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\iservices\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\entities\\wishlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\entities\\wishlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\iservices\\iadmindashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\iservices\\iadmindashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\dtos\\adduserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\dtos\\adduserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\entities\\applicationusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\entities\\applicationusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\ecommerce.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\ecommerce.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\migrations\\20260812122049_add-profile-image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260812122049_add-profile-image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\migrations\\20260515193114_inti_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260515193114_inti_identity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\cateogrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\cateogrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\iservices\\iwishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\iservices\\iwishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\services\\wishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\wishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\repositaries\\wishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\repositaries\\wishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\irepositaries\\iwishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\irepositaries\\iwishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\migrations\\20260811212809_addwishlistitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260811212809_addwishlistitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\product\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\product\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\repositaries\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\repositaries\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\irepositaries\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\irepositaries\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\services\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\iservices\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\iservices\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\repositaries\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\repositaries\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\repositaries\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\repositaries\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\repositaries\\cateogryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\repositaries\\cateogryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\irepositaries\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\irepositaries\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\irepositaries\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\irepositaries\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\migrations\\20260811203702_addcontactmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\migrations\\20260811203702_addcontactmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.dal\\entities\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF63F0A-B856-4A5E-76E0-133FAFA06D14}|Ecommerce.DAL\\Ecommerce.DAL.csproj|solutionrelative:ecommerce.dal\\entities\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\dtos\\getproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\dtos\\getproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\dtos\\userdtos\\cartdtos\\cartviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\dtos\\userdtos\\cartdtos\\cartviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce.bll\\iservices\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A405E14-A19E-4ECF-1F18-CF3F25291956}|Ecommerce.BLL\\Ecommerce.BLL.csproj|solutionrelative:ecommerce.bll\\iservices\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\viewmodels\\productvms\\editproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\viewmodels\\productvms\\editproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|g:\\iti\\mvc\\ecommerce\\ecommerce\\viewmodels\\productvms\\createproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F9CDADA-E133-3523-15B3-4A26F6F988B5}|ECommerce\\ECommerce.PL.csproj|solutionrelative:ecommerce\\viewmodels\\productvms\\createproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\DashboardController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:31:53.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminDashboardDto.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\AdminDashboardDto.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Dtos\\AdminDashboardDto.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\AdminDashboardDto.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Dtos\\AdminDashboardDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:32:50.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-12T13:44:44.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderStatusChartDto.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\AdminDTOs\\OrderStatusChartDto.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Dtos\\AdminDTOs\\OrderStatusChartDto.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\AdminDTOs\\OrderStatusChartDto.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Dtos\\AdminDTOs\\OrderStatusChartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T14:30:11.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminDashboardService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\AdminDashboardService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Services\\AdminDashboardService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\AdminDashboardService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Services\\AdminDashboardService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAgwDwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:36:48.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\AuthController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwDkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T12:10:01.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\AppDbContext.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\AppDbContext.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\AppDbContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T20:33:36.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\OrderController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T19:26:06.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SalesChartDto.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\AdminDTOs\\SalesChartDto.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Dtos\\AdminDTOs\\SalesChartDto.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\AdminDTOs\\SalesChartDto.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Dtos\\AdminDTOs\\SalesChartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T13:49:06.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAE8CAAAAAAAAAAAUwOMBAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-10T19:24:53.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Repositaries\\OrderRepository.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\OrderRepository.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Repositaries\\OrderRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwBQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T13:05:23.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Order\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Order\\Confirmation.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Order\\Confirmation.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Order\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-12T19:27:03.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Program.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Program.cs",
+              "RelativeToolTip": "ECommerce\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAkwEcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T17:40:50.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Services\\OrderService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\OrderService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Services\\OrderService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T19:00:28.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GenericRepo.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\GenericRepo.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Repositaries\\GenericRepo.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\GenericRepo.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Repositaries\\GenericRepo.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T12:30:35.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\IRepositaries\\IOrderRepository.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IOrderRepository.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\IRepositaries\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T13:04:35.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IGenericRepo.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IGenericRepo.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\IRepositaries\\IGenericRepo.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IGenericRepo.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\IRepositaries\\IGenericRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T12:29:54.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\CartController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAIwE8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T13:50:59.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Order.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Entities\\Order.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\Order.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Entities\\Order.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:28:54.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Entities\\OrderItem.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:45:42.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260812192221_add-paymentstatus-orderstatus.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260812192221_add-paymentstatus-orderstatus.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Migrations\\20260812192221_add-paymentstatus-orderstatus.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260812192221_add-paymentstatus-orderstatus.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Migrations\\20260812192221_add-paymentstatus-orderstatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T19:22:22.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAWwKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-09T14:13:38.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Product.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Entities\\Product.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\Product.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:45:43.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\AccountController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAEwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T12:54:38.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "WishlistItem.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\WishlistItem.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Entities\\WishlistItem.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\WishlistItem.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Entities\\WishlistItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T21:26:32.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\IServices\\IOrderService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IOrderService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\IServices\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T19:00:21.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IAdminDashboardService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IAdminDashboardService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\IServices\\IAdminDashboardService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IAdminDashboardService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\IServices\\IAdminDashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:35:46.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ApplicationUsers.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\ApplicationUsers.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Entities\\ApplicationUsers.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\ApplicationUsers.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Entities\\ApplicationUsers.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T12:16:58.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AddUserDto.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\AddUserDto.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Dtos\\AddUserDto.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\AddUserDto.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Dtos\\AddUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:52:18.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Ecommerce.BLL.csproj",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Ecommerce.BLL.csproj",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Ecommerce.BLL.csproj",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Ecommerce.BLL.csproj",
+              "RelativeToolTip": "Ecommerce.BLL\\Ecommerce.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-12T13:31:39.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\UserController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:20:41.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EditProfile.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Account\\EditProfile.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Account\\EditProfile.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Account\\EditProfile.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Account\\EditProfile.cshtml",
+              "ViewState": "AgIAAGcAAAAAAAAAAADwvw8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-12T13:13:00.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20260515193114_Inti_Identity.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260515193114_Inti_Identity.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Migrations\\20260515193114_Inti_Identity.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260515193114_Inti_Identity.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Migrations\\20260515193114_Inti_Identity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T13:04:34.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-12T13:00:36.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\ViewModels\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\ProfileViewModel.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\ViewModels\\ProfileViewModel.cs",
+              "RelativeToolTip": "ECommerce\\ViewModels\\ProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T12:53:29.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260812122049_add-profile-image.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260812122049_add-profile-image.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Migrations\\20260812122049_add-profile-image.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260812122049_add-profile-image.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Migrations\\20260812122049_add-profile-image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T12:20:50.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CateogryController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\CateogryController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\CateogryController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\CateogryController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\CateogryController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T11:54:38.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\WishList\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\WishList\\Index.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\WishList\\Index.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\WishList\\Index.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAiwBIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-12T11:49:54.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "WishlistController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\WishlistController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\WishlistController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\WishlistController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\WishlistController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T11:45:18.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Product\\Details.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAYwGEAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:39:53.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IWishlistService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IWishlistService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\IServices\\IWishlistService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IWishlistService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\IServices\\IWishlistService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T11:38:04.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\ProductController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T17:49:05.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "WishlistService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\WishlistService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Services\\WishlistService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\WishlistService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Services\\WishlistService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T11:37:42.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "WishlistRepository.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\WishlistRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Repositaries\\WishlistRepository.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\WishlistRepository.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Repositaries\\WishlistRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T11:35:06.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IWishlistRepository.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IWishlistRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\IRepositaries\\IWishlistRepository.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IWishlistRepository.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\IRepositaries\\IWishlistRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T11:33:11.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20260811212809_AddWishlistItems.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260811212809_AddWishlistItems.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Migrations\\20260811212809_AddWishlistItems.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260811212809_AddWishlistItems.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Migrations\\20260811212809_AddWishlistItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T21:28:09.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\HomeController.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T18:37:45.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IProductService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\IServices\\IProductService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IProductService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\IServices\\IProductService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwA4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T19:51:08.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Product\\Search.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Product\\Search.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Product\\Search.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Product\\Search.cshtml",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAG8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-11T21:20:39.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Services\\ProductService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\ProductService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Services\\ProductService.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAADwv6EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T19:41:54.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ProductRepo.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\ProductRepo.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Repositaries\\ProductRepo.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\ProductRepo.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Repositaries\\ProductRepo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T19:42:38.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ContactService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\ContactService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Services\\ContactService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\ContactService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Services\\ContactService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwCAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T20:55:57.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IProductRepo.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IProductRepo.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\IRepositaries\\IProductRepo.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IProductRepo.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\IRepositaries\\IProductRepo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T19:44:34.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IContactService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IContactService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\IServices\\IContactService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\IContactService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\IServices\\IContactService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T20:55:18.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Repositaries\\ContactRepository.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\ContactRepository.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Repositaries\\ContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T20:41:03.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\IRepositaries\\ICartRepository.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\ICartRepository.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\IRepositaries\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T14:50:29.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IContactRepository.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IContactRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\IRepositaries\\IContactRepository.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\IRepositaries\\IContactRepository.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\IRepositaries\\IContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T20:38:53.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20260811203702_AddContactMessages.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260811203702_AddContactMessages.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Migrations\\20260811203702_AddContactMessages.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Migrations\\20260811203702_AddContactMessages.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Migrations\\20260811203702_AddContactMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T20:37:03.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\CartRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Repositaries\\CartRepository.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\CartRepository.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Repositaries\\CartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T14:50:12.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ContactMessage.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\ContactMessage.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Entities\\ContactMessage.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Entities\\ContactMessage.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Entities\\ContactMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T20:32:22.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAiwJ4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-11T20:27:38.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CateogryRepo.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\CateogryRepo.cs",
+              "RelativeDocumentMoniker": "Ecommerce.DAL\\Repositaries\\CateogryRepo.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.DAL\\Repositaries\\CateogryRepo.cs",
+              "RelativeToolTip": "Ecommerce.DAL\\Repositaries\\CateogryRepo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T16:22:57.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Home\\About.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAiwJUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-10T19:06:05.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Product\\Index.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-10T18:26:52.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Home\\Index.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAJ0DAAAAAAAAAAAnwAkFAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-20T19:02:56.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "GetProductDto.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\GetProductDto.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Dtos\\GetProductDto.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\GetProductDto.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Dtos\\GetProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T20:11:50.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ECommerce\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "ECommerce\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAwJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:32:14.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Services\\CartService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Services\\CartService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Services\\CartService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwFkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T14:56:22.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CartViewDto.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\UserDTOs\\CartDtos\\CartViewDto.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\Dtos\\UserDTOs\\CartDtos\\CartViewDto.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\Dtos\\UserDTOs\\CartDtos\\CartViewDto.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\Dtos\\UserDTOs\\CartDtos\\CartViewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T14:58:11.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\ICartService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.BLL\\IServices\\ICartService.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\Ecommerce.BLL\\IServices\\ICartService.cs",
+              "RelativeToolTip": "Ecommerce.BLL\\IServices\\ICartService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA/wAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T14:56:32.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "CreateProductViewModel.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\ViewModels\\ProductVMs\\CreateProductViewModel.cs",
+              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\ProductVMs\\CreateProductViewModel.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\ViewModels\\ProductVMs\\CreateProductViewModel.cs",
+              "RelativeToolTip": "ECommerce\\ViewModels\\ProductVMs\\CreateProductViewModel.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwBUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T20:07:06.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "EditProductViewModel.cs",
+              "DocumentMoniker": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\ViewModels\\ProductVMs\\EditProductViewModel.cs",
+              "RelativeDocumentMoniker": "ECommerce\\ViewModels\\ProductVMs\\EditProductViewModel.cs",
+              "ToolTip": "G:\\ITI\\MVC\\ECommerce\\ECommerce\\ViewModels\\ProductVMs\\EditProductViewModel.cs",
+              "RelativeToolTip": "ECommerce\\ViewModels\\ProductVMs\\EditProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T20:05:36.761Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

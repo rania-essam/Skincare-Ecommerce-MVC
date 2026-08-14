@@ -22,13 +22,13 @@ namespace Ecommerce.DAL.Entities
 
         [Required]
         [Column(TypeName = "decimal(18,2)")]
-        public decimal? Price { get; set; }
+        public decimal Price { get; set; }
 
         [Required]
-        public int? StockQuantity { get; set; }
+        public int StockQuantity { get; set; }
 
         [StringLength(500)]
-        public string? ImageUrl { get; set; }
+        public string ImageUrl { get; set; }
 
         [Required]
         [StringLength(100)]
@@ -36,28 +36,28 @@ namespace Ecommerce.DAL.Entities
 
 
         [Required]
-        public SkinType? SkinType { get; set; }
+        public SkinType SkinType { get; set; }
 
 
-        public string? CategorySlug { get; set; } = string.Empty;
+        public string CategorySlug { get; set; } = string.Empty;
 
-        public string ImageEmoji { get; set; }
+        public string? ImageEmoji { get; set; }
 
-        public string ImageBg { get; set; }
+        public string? ImageBg { get; set; }
 
         public string? ImagePath { get; set; }
         public bool IsBestseller { get; set; }
         public bool IsNew { get; set; }
         public double Rating { get; set; }
         public int ReviewCount { get; set; }
-        public Cateogry cateogry { get; set; }=new Cateogry();
+        public Cateogry? cateogry { get; set; }
 
         public int CateogryId { get; set; }
         public List<string> Ingredients { get; set; } = new();
 
         public bool IsAvailable { get; set; } = true;
 
-        public DateTime CreatedAt { get; set; } = DateTime.Now;
+        public DateTime CreatedAt { get; set; } 
 
         public ICollection<CartItem> CartItems { get; set; }
         public ICollection<OrderItem> OrderItems { get; set; }

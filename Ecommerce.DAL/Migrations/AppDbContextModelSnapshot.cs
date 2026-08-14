@@ -17,7 +17,7 @@ namespace Ecommerce.DAL.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.7")
+                .HasAnnotation("ProductVersion", "10.0.8")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -45,6 +45,10 @@ namespace Ecommerce.DAL.Migrations
                     b.Property<bool>("EmailConfirmed")
                         .HasColumnType("bit");
 
+                    b.Property<string>("FullName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<bool>("LockoutEnabled")
                         .HasColumnType("bit");
 
@@ -67,6 +71,9 @@ namespace Ecommerce.DAL.Migrations
 
                     b.Property<bool>("PhoneNumberConfirmed")
                         .HasColumnType("bit");
+
+                    b.Property<string>("ProfileImageUrl")
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("SecurityStamp")
                         .HasColumnType("nvarchar(max)");
@@ -164,6 +171,59 @@ namespace Ecommerce.DAL.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Categories");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Description = "Premium organic skincare products",
+                            ImageUrl = "~/Images/Categories/skincare.jpg",
+                            Name = "Skin Care"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Description = "Nourishing body lotions and scrubs",
+                            ImageUrl = "~/Images/Categories/bodycare.jpg",
+                            Name = "Body Care"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Description = "Natural haircare and oils",
+                            ImageUrl = "~/Images/Categories/haircare.jpg",
+                            Name = "Hair Care"
+                        });
+                });
+
+            modelBuilder.Entity("Ecommerce.DAL.Entities.ContactMessage", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Email")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)");
+
+                    b.Property<string>("Message")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<DateTime>("SentAt")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("ContactMessages");
                 });
 
             modelBuilder.Entity("Ecommerce.DAL.Entities.Order", b =>
@@ -177,7 +237,11 @@ namespace Ecommerce.DAL.Migrations
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("datetime2");
 
-                    b.Property<string>("Status")
+                    b.Property<string>("OrderStatus")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("PaymentStatus")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
@@ -237,6 +301,10 @@ namespace Ecommerce.DAL.Migrations
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
 
+                    b.Property<string>("CategorySlug")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<int>("CateogryId")
                         .HasColumnType("int");
 
@@ -248,12 +316,35 @@ namespace Ecommerce.DAL.Migrations
                         .HasMaxLength(1000)
                         .HasColumnType("nvarchar(1000)");
 
+                    b.Property<string>("ImageBg")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ImageEmoji")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("ImagePath")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("ImageUrl")
+                        .IsRequired()
                         .HasMaxLength(500)
                         .HasColumnType("nvarchar(500)");
 
+                    b.Property<string>("Ingredients")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<bool>("IsAvailable")
                         .HasColumnType("bit");
+
+                    b.Property<bool>("IsBestseller")
+                        .HasColumnType("bit");
+
+                    b.Property<bool>("IsNew")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("LongDescription")
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Name")
                         .IsRequired()
@@ -262,6 +353,12 @@ namespace Ecommerce.DAL.Migrations
 
                     b.Property<decimal>("Price")
                         .HasColumnType("decimal(18,2)");
+
+                    b.Property<double>("Rating")
+                        .HasColumnType("float");
+
+                    b.Property<int>("ReviewCount")
+                        .HasColumnType("int");
 
                     b.Property<int>("SkinType")
                         .HasColumnType("int");
@@ -274,6 +371,123 @@ namespace Ecommerce.DAL.Migrations
                     b.HasIndex("CateogryId");
 
                     b.ToTable("Products");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Brand = "Botany",
+                            CategorySlug = "skin",
+                            CateogryId = 1,
+                            CreatedAt = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Brightening vitamin C & rosehip oil",
+                            ImageBg = "#FFFDF9",
+                            ImageEmoji = "✨",
+                            ImageUrl = "/Images/SkinCare/1.jpg",
+                            Ingredients = "",
+                            IsAvailable = true,
+                            IsBestseller = true,
+                            IsNew = false,
+                            Name = "Rose Hip Glow Serum",
+                            Price = 42.00m,
+                            Rating = 4.7999999999999998,
+                            ReviewCount = 312,
+                            SkinType = 5,
+                            StockQuantity = 50
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Brand = "Botany",
+                            CategorySlug = "skin",
+                            CateogryId = 1,
+                            CreatedAt = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Deep hydration for sensitive skin",
+                            ImageBg = "#F7F5F0",
+                            ImageEmoji = "🌼",
+                            ImageUrl = "/Images/SkinCare/2.jpg",
+                            Ingredients = "",
+                            IsAvailable = true,
+                            IsBestseller = false,
+                            IsNew = false,
+                            Name = "Calendula Moisture Cream",
+                            Price = 38.00m,
+                            Rating = 4.7000000000000002,
+                            ReviewCount = 205,
+                            SkinType = 4,
+                            StockQuantity = 40
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Brand = "Botany",
+                            CategorySlug = "body",
+                            CateogryId = 2,
+                            CreatedAt = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Creamy, gourmand hydration for dry winter skin",
+                            ImageBg = "#FCFBF7",
+                            ImageEmoji = "🍦",
+                            ImageUrl = "/Images/BodyCare/11.png",
+                            Ingredients = "",
+                            IsAvailable = true,
+                            IsBestseller = true,
+                            IsNew = false,
+                            Name = "Vanilla Bean Body Butter",
+                            Price = 36.00m,
+                            Rating = 4.9000000000000004,
+                            ReviewCount = 540,
+                            SkinType = 1,
+                            StockQuantity = 30
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Brand = "Botany",
+                            CategorySlug = "hair",
+                            CateogryId = 3,
+                            CreatedAt = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Concentrated formula for thicker, fuller hair",
+                            ImageBg = "#F4F7F4",
+                            ImageEmoji = "🌿",
+                            ImageUrl = "/Images/HairCare/Natural hair oil for hair growth 💗.jfif",
+                            Ingredients = "",
+                            IsAvailable = true,
+                            IsBestseller = true,
+                            IsNew = true,
+                            Name = "Biotin Growth Serum",
+                            Price = 45.00m,
+                            Rating = 4.9000000000000004,
+                            ReviewCount = 310,
+                            SkinType = 5,
+                            StockQuantity = 25
+                        });
+                });
+
+            modelBuilder.Entity("Ecommerce.DAL.Entities.WishlistItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("AddedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("ProductId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ProductId");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("WishlistItems");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
@@ -478,6 +692,25 @@ namespace Ecommerce.DAL.Migrations
                         .IsRequired();
 
                     b.Navigation("cateogry");
+                });
+
+            modelBuilder.Entity("Ecommerce.DAL.Entities.WishlistItem", b =>
+                {
+                    b.HasOne("Ecommerce.DAL.Entities.Product", "Product")
+                        .WithMany()
+                        .HasForeignKey("ProductId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Ecommerce.DAL.Entities.ApplicationUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Product");
+
+                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>

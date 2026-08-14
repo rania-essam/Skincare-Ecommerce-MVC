@@ -1,5 +1,6 @@
 G:\ITI\MVC\ECommerce\ECommerce\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
 G:\ITI\MVC\ECommerce\ECommerce\wwwroot\lib\jquery\dist\jquery.min.js
+G:\ITI\MVC\ECommerce\ECommerce\wwwroot\css\account.css
 G:\ITI\MVC\ECommerce\ECommerce\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
 G:\ITI\MVC\ECommerce\ECommerce\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
 G:\ITI\MVC\ECommerce\ECommerce\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
@@ -63,25 +64,21 @@ G:\ITI\MVC\ECommerce\ECommerce\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.
 wwwroot\Images\1.png
 wwwroot\Images\BodyCare\1.jfif
 wwwroot\Images\BodyCare\10.jfif
-wwwroot\Images\BodyCare\11.jfif
+wwwroot\Images\BodyCare\11.png
 wwwroot\Images\BodyCare\12.jfif
-wwwroot\Images\BodyCare\14.jfif
 wwwroot\Images\BodyCare\2.jfif
 wwwroot\Images\BodyCare\3.jfif
 wwwroot\Images\BodyCare\6.jfif
-wwwroot\Images\BodyCare\7.png
 wwwroot\Images\BodyCare\8.jfif
 wwwroot\Images\BodyCare\9.jfif
-wwwroot\Images\HairCare\1.jpg
-wwwroot\Images\HairCare\10.jpg
-wwwroot\Images\HairCare\2.jpg
-wwwroot\Images\HairCare\3.jpg
-wwwroot\Images\HairCare\4.jpg
-wwwroot\Images\HairCare\5.jpg
-wwwroot\Images\HairCare\6.jpg
-wwwroot\Images\HairCare\7.jpg
-wwwroot\Images\HairCare\8.jpg
-wwwroot\Images\HairCare\9.jpg
+wwwroot\Images\Gemini_Generated_Image_vjisbivjisbivjis.png
+wwwroot\Images\HairCare\Extreme Hair Growth_ The _Magic Oil_ Recipe 🌿.jfif
+wwwroot\Images\HairCare\How Long Does It Take to See Hair Regrowth_.jfif
+wwwroot\Images\HairCare\Natural hair oil for hair growth 💗.jfif
+wwwroot\Images\HairCare\Top 10 Oils for Faster Hair Growth.jfif
+wwwroot\Images\HairCare\Transform Your Curls_ 3-in-1 Leave-In, Cream, & Gel with Argan Oil & Cocoa Butter! ✨🌀.jfif
+wwwroot\Images\HairCare\download (1).jfif
+wwwroot\Images\HairCare\download (2).jfif
 wwwroot\Images\SkinCare\1.jpg
 wwwroot\Images\SkinCare\10.jpg
 wwwroot\Images\SkinCare\11.jpg
@@ -99,9 +96,22 @@ wwwroot\Images\SkinCare\6.jpg
 wwwroot\Images\SkinCare\8.jpg
 wwwroot\Images\SkinCare\9.jpg
 wwwroot\Images\bg.png
+wwwroot\Images\body-care\25c6822e-83b9-4bb0-ae86-65b356f15b96_9.jfif
+wwwroot\Images\body-care\7fd383e2-a9d3-4c98-81e0-ee3f0dc452bb_1.png
+wwwroot\Images\body-care\83517544-d0a3-4d0d-9e7a-7fe0336b548c_25c6822e-83b9-4bb0-ae86-65b356f15b96_9.jfif
+wwwroot\Images\bodycare.jpg
+wwwroot\Images\haircare.jpg
 wwwroot\Images\homeskin.jfif
+wwwroot\Images\posterskin.jfif
 wwwroot\Images\ppg.png
+wwwroot\Images\skin-care\3fa0ec22-6ffd-49c3-afc2-6c16cb4e6032_13.jpg
+wwwroot\Images\skin-care\5464ab9a-9305-4678-9a9e-dbe60ff6f37a_13.jpg
+wwwroot\Images\skin-care\ad5759cd-fef5-4b65-bace-d7e009a35406_6.jfif
+wwwroot\Images\skin-care\d50ad79b-6d02-4228-80d3-ed9db9f7d1db_5.jpg
+wwwroot\Images\skin-care\d785943f-5b0f-4661-97de-bcf20fe00898_13.jpg
+wwwroot\Images\skincare.jpg
 wwwroot\Images\“Aesthetic Forest Sunlight Rays Photography.jfif
+wwwroot\css\account.css
 wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\js\site.js

@@ -3,6 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Identity.Client;
 using System;
 using System.Collections.Generic;
+using System.Linq.Expressions;
 using System.Text;
 
 namespace Ecommerce.DAL.Repositaries
@@ -79,6 +80,13 @@ namespace Ecommerce.DAL.Repositaries
             {
                 _dbset.Remove(entity);
             }
+        }
+
+        public async Task<T?> GetAsync(
+           Expression<Func<T, bool>> predicate)
+        {
+            return await _context.Set<T>()
+                .FirstOrDefaultAsync(predicate);
         }
     }
 }

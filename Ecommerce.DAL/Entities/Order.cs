@@ -15,7 +15,10 @@ namespace Ecommerce.DAL.Entities
 
         public decimal TotalPrice { get; set; }
 
-        public string Status { get; set; } = "Pending";
+        public string OrderStatus { get; set; } = "Pending";
+
+        public string  PaymentStatus { get; set; } = "Pending";
+
 
         public ICollection<OrderItem> Items { get; set; }
             = new List<OrderItem>();

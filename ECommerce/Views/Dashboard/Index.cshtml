@@ -1,0 +1,642 @@
+﻿@using System.Text.Json
+@model Ecommerce.BLL.Dtos.AdminDashboardDto
+
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<style>
+
+        body {
+        background-color: #ded2c2;
+    }
+
+    .card {
+        background-color: #fffaf3;
+        border: 1px solid #d6c5b0;
+        border-radius: 20px;
+    }
+
+    .card-header {
+        background-color: transparent;
+        border-bottom: 1px solid #e2d5c5;
+    }
+
+    .dashboard {
+       background-color: #d4c5b3;
+        min-height: 100vh;
+        padding: 30px;
+    }
+
+    .dashboard-title {
+        color: #26352d;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+    }
+
+    .dashboard-subtitle {
+        color: #8a928c;
+        font-size: 14px;
+    }
+
+    /* Statistics Cards */
+
+    .stat-card {
+        background: #ffffff;
+        border: none;
+        border-radius: 18px;
+        box-shadow: 0 5px 20px rgba(38, 53, 45, 0.06);
+        transition: all 0.25s ease;
+    }
+
+    .stat-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(38, 53, 45, 0.10);
+    }
+
+    .stat-label {
+        color: #8a928c;
+        font-size: 13px;
+        font-weight: 500;
+        margin-bottom: 8px;
+    }
+
+    .stat-value {
+        color: #26352d;
+        font-size: 28px;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    .stat-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        background: #eef3ed;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #607765;
+        font-size: 18px;
+    }
+
+    /* Chart Cards */
+
+    .dashboard-card {
+        background: #ffffff;
+        border: none;
+        border-radius: 18px;
+        box-shadow: 0 5px 20px rgba(38, 53, 45, 0.06);
+        overflow: hidden;
+    }
+
+    .dashboard-card-header {
+        background: transparent;
+        border-bottom: 1px solid #f0f1ee;
+        padding: 18px 22px;
+    }
+
+    .dashboard-card-title {
+        color: #26352d;
+        font-size: 16px;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    .dashboard-card-body {
+        padding: 22px;
+    }
+
+    .chart-container {
+        height: 300px;
+        position: relative;
+    }
+
+    /* Orders Table */
+
+    .orders-table {
+        margin-bottom: 0;
+    }
+
+    .orders-table thead th {
+        color: #8a928c;
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        border-bottom: 1px solid #eef0ed;
+        padding: 14px 16px;
+    }
+
+    .orders-table tbody td {
+        color: #4c574f;
+        font-size: 14px;
+        padding: 16px;
+        vertical-align: middle;
+        border-bottom: 1px solid #f2f3f1;
+    }
+
+    .order-id {
+        color: #26352d;
+        font-weight: 600;
+    }
+
+    .view-btn {
+        border: 1px solid #cbd6cc;
+        color: #607765;
+        border-radius: 8px;
+        padding: 5px 13px;
+        font-size: 12px;
+        transition: 0.2s;
+    }
+
+    .view-btn:hover {
+        background: #607765;
+        color: white;
+        border-color: #607765;
+    }
+
+</style>
+
+
+<div class="dashboard">
+
+    <!-- Header -->
+
+    <div class="mb-4">
+
+        <h2 class="dashboard-title mb-1">
+            Dashboard
+        </h2>
+
+        <p class="dashboard-subtitle mb-0">
+            Overview of your skincare store
+        </p>
+
+    </div>
+
+
+    <!-- Statistics -->
+
+    <div class="row g-4 mb-4">
+
+        <!-- Products -->
+
+        <div class="col-md-6 col-xl-3">
+
+            <div class="stat-card">
+
+                <div class="card-body p-4">
+
+                    <div class="d-flex justify-content-between align-items-start">
+
+                        <div>
+                            <div class="stat-label">
+                                Total Products
+                            </div>
+
+                            <h2 class="stat-value">
+                                @Model.TotalProducts
+                            </h2>
+                        </div>
+
+                        <div class="stat-icon">
+                            🧴
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Orders -->
+
+        <div class="col-md-6 col-xl-3">
+
+            <div class="stat-card">
+
+                <div class="card-body p-4">
+
+                    <div class="d-flex justify-content-between align-items-start">
+
+                        <div>
+
+                            <div class="stat-label">
+                                Total Orders
+                            </div>
+
+                            <h2 class="stat-value">
+                                @Model.TotalOrders
+                            </h2>
+
+                        </div>
+
+                        <div class="stat-icon">
+                            📦
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Customers -->
+
+        <div class="col-md-6 col-xl-3">
+
+            <div class="stat-card">
+
+                <div class="card-body p-4">
+
+                    <div class="d-flex justify-content-between align-items-start">
+
+                        <div>
+
+                            <div class="stat-label">
+                                Total Customers
+                            </div>
+
+                            <h2 class="stat-value">
+                                @Model.TotalCustomers
+                            </h2>
+
+                        </div>
+
+                        <div class="stat-icon">
+                            👥
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Sales -->
+
+        <div class="col-md-6 col-xl-3">
+
+            <div class="stat-card">
+
+                <div class="card-body p-4">
+
+                    <div class="d-flex justify-content-between align-items-start">
+
+                        <div>
+
+                            <div class="stat-label">
+                                Total Sales
+                            </div>
+
+                            <h2 class="stat-value">
+                                @Model.TotalSales.ToString("N0")
+                            </h2>
+
+                            <small class="dashboard-subtitle">
+                                EGP
+                            </small>
+
+                        </div>
+
+                        <div class="stat-icon">
+                            💰
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Charts -->
+
+    <div class="row g-4 mb-4">
+
+
+        <!-- Sales Chart -->
+
+        <div class="col-lg-8">
+
+            <div class="dashboard-card h-100">
+
+                <div class="dashboard-card-header">
+
+                    <h5 class="dashboard-card-title">
+                        Sales Overview
+                    </h5>
+
+                </div>
+
+                <div class="dashboard-card-body">
+
+                    <div class="chart-container">
+
+                        <canvas id="salesChart"></canvas>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Order Status -->
+
+        <div class="col-lg-4">
+
+            <div class="dashboard-card h-100">
+
+                <div class="dashboard-card-header">
+
+                    <h5 class="dashboard-card-title">
+                        Order Status
+                    </h5>
+
+                </div>
+
+                <div class="dashboard-card-body">
+
+                    <div class="chart-container">
+
+                        <canvas id="orderStatusChart"></canvas>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Recent Orders -->
+
+    <div class="dashboard-card">
+
+        <div class="dashboard-card-header">
+
+            <h5 class="dashboard-card-title">
+                Recent Orders
+            </h5>
+
+        </div>
+
+
+        <div class="table-responsive">
+
+            <table class="table orders-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Order</th>
+                        <th>Customer</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    @foreach (var order in Model.RecentOrders)
+                    {
+                        <tr>
+
+                            <td class="order-id">
+                                #@order.OrderId
+                            </td>
+
+                            <td>
+                                @order.CustomerName
+                            </td>
+
+                            <td>
+                                @order.TotalPrice.ToString("N0") EGP
+                            </td>
+
+                            <td>
+
+                                @if (order.Status == "Pending")
+                                {
+                                    <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2">
+                                        Pending
+                                    </span>
+                                }
+                                else if (order.Status == "Completed")
+                                {
+                                    <span class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2">
+                                        Completed
+                                    </span>
+                                }
+                                else if (order.Status == "Cancelled")
+                                {
+                                    <span class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2">
+                                        Cancelled
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge rounded-pill bg-secondary-subtle text-secondary-emphasis px-3 py-2">
+                                        @order.Status
+                                    </span>
+                                }
+
+                            </td>
+
+                            <td>
+                                @order.CreatedAt.ToString("dd MMM yyyy")
+                            </td>
+
+                            <td>
+
+                                <a asp-controller="Order"
+                                   asp-action="Confirmation"
+                                   asp-route-id="@order.OrderId"
+                                   class="btn view-btn">
+
+                                    View
+
+                                </a>
+
+                            </td>
+
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+@section Scripts {
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+
+        // =========================
+        // Sales Chart
+        // =========================
+
+        const salesData = @Html.Raw(
+            JsonSerializer.Serialize(Model.SalesChart)
+        );
+
+        const labels = salesData.map(x => x.Date);
+
+        const sales = salesData.map(x => x.Sales);
+
+        const ctx = document.getElementById('salesChart');
+
+        new Chart(ctx, {
+
+            type: 'line',
+
+            data: {
+
+                labels: labels,
+
+              
+        datasets: [{
+            label: 'Sales (EGP)',
+            data: sales,
+
+            borderColor: '#8B6B4A',
+            backgroundColor: 'rgba(139, 107, 74, 0.18)',
+
+            borderWidth: 3,
+            tension: 0.4,
+
+            pointBackgroundColor: '#8B6B4A',
+            pointBorderColor: '#ffffff',
+
+            pointRadius: 5,
+            pointHoverRadius: 7,
+
+            fill: true
+        }]
+            },
+
+            options: {
+
+                responsive: true,
+
+                maintainAspectRatio: false,
+
+                plugins: {
+
+                    legend: {
+                        display: true
+                    }
+
+                },
+
+                scales: {
+
+                    y: {
+                        beginAtZero: true
+                    }
+
+                }
+
+            }
+
+        });
+
+
+        // =========================
+        // Order Status Chart
+        // =========================
+
+        const orderStatusData = @Html.Raw(
+            JsonSerializer.Serialize(Model.OrderStatusChart)
+        );
+
+        const statusLabels =
+            orderStatusData.map(x => x.Status);
+
+        const statusCounts =
+            orderStatusData.map(x => x.Count);
+
+        const statusCtx =
+            document.getElementById('orderStatusChart');
+
+        new Chart(statusCtx, {
+
+            type: 'doughnut',
+
+            data: {
+
+                labels: statusLabels,
+datasets: [{
+    label: 'Orders',
+    data: statusCounts,
+
+    backgroundColor: [
+        '#8B6B4A',
+        '#B89B72',
+        '#A8B09A',
+        '#D8C7A8',
+        '#6F765F'
+    ],
+
+    borderWidth: 2,
+    borderColor: '#ffffff'
+}]
+            },
+
+            options: {
+
+                responsive: true,
+
+                maintainAspectRatio: false,
+
+                cutout: '68%',
+
+                plugins: {
+
+                    legend: {
+                        position: 'bottom'
+                    }
+
+                }
+
+            }
+
+        });
+
+    </script>
+
+}

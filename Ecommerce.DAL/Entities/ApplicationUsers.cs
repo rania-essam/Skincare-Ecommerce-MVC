@@ -11,10 +11,14 @@ namespace Ecommerce.DAL.Entities
 
     public class ApplicationUser : IdentityUser
     {
-          public string? Address { get; set; }
+
+        public string? ProfileImageUrl { get; set; }
+        public string? Address { get; set; }
 
         [MaxLength(130)]
         public override string? UserName { get => base.UserName; set => base.UserName = value; }
+
+        public string FullName { get; set; } = string.Empty;
         public Cart Cart { get; set; }
 
 

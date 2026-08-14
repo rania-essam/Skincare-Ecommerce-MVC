@@ -27,10 +27,16 @@ namespace Ecommerce.BLL.Services
                 ImageUrl = product.ImageURL,
                 StockQuantity = product.StockQuantity,
                 Brand = product.Brand,
-                SkinType = product.SkinType
+                SkinType = product.SkinType,
+                IsBestseller = product.IsBestseller,
+                IsNew = product.IsNew,
+                CateogryId=product.CategoryId
+
             };
 
             await _productRepo.AddAsync(productEntity);
+
+            await _productRepo.SaveChangesAsync();
         }
 
         public async Task DeleteAsync(int id)
@@ -38,37 +44,61 @@ namespace Ecommerce.BLL.Services
               await _productRepo.DeleteAsync(id);
         }
 
-        public Task<IEnumerable<GetProductDto>> GetAllAsync()
+        public async Task<IEnumerable<GetProductDto>> GetAllAsync(int categoryId)
         {
-            throw new NotImplementedException();
+            var products = await _productRepo.GetProductsByCategoryAsync(categoryId);
+            if (products == null || !products.Any())
+            {
+                throw new Exception("No products found");
+            }
+
+
+            IEnumerable<GetProductDto> productDtos = products.Select(p => new GetProductDto
+            {
+                Id = p.Id,
+                Name = p.Name,
+                Price = p.Price,
+                Description = p.Description,
+                StockQuantity = p.StockQuantity,
+                Brand = p.Brand,
+                SkinType = p.SkinType,
+
+                ImageUrl = p.ImageUrl,
+                IsBestseller = p.IsBestseller,
+                IsNew = p.IsNew,
+                Rating = p.Rating,
+                ReviewCount = p.ReviewCount
+            });
+
+            return productDtos;
         }
 
-        public Task<GetProductDto?> GetByIdAsync(int id)
+
+        public async Task<IEnumerable<GetProductDto>> GetAllAsync()
         {
-            throw new NotImplementedException();
-        }
+            var products = await _productRepo.GetAllAsync();
 
-        //public async Task<IEnumerable<GetProductDto>> GetAllAsync()
-        //{
-        //    var products = await _productRepo.GetAllAsync();
+            if (products == null || !products.Any())
+            {
+                return Enumerable.Empty<GetProductDto>();
+            }
 
-        //    if( products.Count() == 0 || products is null)
-        //    {
-        //        throw new Exception("NO Products found");
-        //    }
-        //    IEnumerable<GetProductDto> productDtos = products.Select(p => new GetProductDto
-        //    { 
-        //        Id=p.Id,
-        //        Name = p.Name,
-        //        Price = p.Price,
-        //        Description = p.Description,
-        //        StockQuantity = p.StockQuantity,
-        //        Brand = p.Brand,
-        //        SkinType = p.SkinType
-        //    });
-
-        //    return productDtos;
-        //}
+            return products.Select(p => new GetProductDto
+            {
+                Id = p.Id,
+                Name = p.Name,
+                Price = p.Price,
+                Description = p.Description,
+                StockQuantity = p.StockQuantity,
+                Brand = p.Brand,
+                SkinType = p.SkinType,
+                ImageUrl = p.ImageUrl,
+                IsBestseller = p.IsBestseller,
+                IsNew = p.IsNew,
+                Rating = p.Rating,
+                ReviewCount = p.ReviewCount
+            });
+        } // Get Products of all cateogries 
 
 
         public async Task SaveUserData()
@@ -96,21 +126,60 @@ namespace Ecommerce.BLL.Services
             await _productRepo.UpdateAsync(p);
         }
 
-        //public async Task<GetProductDto?> GetByIdAsync(int id)
-        //{
-        //    var product = await _productRepo.GetAsync(id);
-        //    if (product == null) throw new Exception("Product not found");
+        public async Task<GetProductDto?> GetByIdAsync(int id)
+        {
+            var product = await _productRepo.GetAsync(id);
+            if (product == null) throw new Exception("Product not found");
 
-        //    return new GetProductDto
-        //    {
-        //        Id = product.Id,
-        //        Name = product.Name,
-        //        Price = product.Price,
-        //        Description = product.Description,
-        //        StockQuantity = product.StockQuantity,
-        //        Brand = product.Brand,
-        //        SkinType = product.SkinType
-        //    };
-        //}
+            return new GetProductDto
+            {
+                Id = product.Id,
+                Name = product.Name,
+                Price = product.Price,
+                Description = product.Description,
+                StockQuantity = product.StockQuantity,
+                Brand = product.Brand,
+                SkinType = product.SkinType,
+                ImageUrl=product.ImageUrl,
+                IsBestseller = product.IsBestseller,
+                IsNew = product.IsNew,
+                Rating = product.Rating,
+                ReviewCount = product.ReviewCount,
+                CateogryId= product.CateogryId
+            };
+        }
+
+        public async Task<IEnumerable<GetProductDto>> SearchAsync(string query)
+        {
+
+            if (string.IsNullOrWhiteSpace(query))
+            {
+                return Enumerable.Empty<GetProductDto>();
+            }
+
+
+            var matched = await _productRepo.SearchByNameAsync(query);
+
+
+            return matched.Select(p => new GetProductDto
+            {
+                Id = p.Id,
+                Name = p.Name,
+                Price = p.Price,
+                Description = p.Description,
+                StockQuantity = p.StockQuantity,
+                Brand = p.Brand,
+                SkinType = p.SkinType,
+                ImageUrl = p.ImageUrl,
+                IsBestseller = p.IsBestseller,
+                IsNew = p.IsNew,
+                Rating = p.Rating,
+                ReviewCount = p.ReviewCount
+            });
+
+
+        }
+
+
     }
 }

@@ -7,5 +7,9 @@ namespace Ecommerce.DAL.IRepositaries
 {
     public interface IProductRepo:IGenericRepo<Product>
     {
+
+        Task<IEnumerable<Product>> GetProductsByCategoryAsync(int categoryId);
+
+        Task<IEnumerable<Product>> SearchByNameAsync(string query);
     }
 }

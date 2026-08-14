@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ecommerce.DAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0072bdcea0aa7cfb1a0767587506691216720e7c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b355dd7ca0788ad8f4ed3b0c4dbcfdcc1a61c03")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ecommerce.DAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ecommerce.DAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

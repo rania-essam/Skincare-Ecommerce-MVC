@@ -1,0 +1,178 @@
+﻿@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<style>
+    .contact-hero {
+        background: linear-gradient(155deg, #E2D5C3 0%, #C4A882 100%);
+        padding: 70px 20px 50px;
+        text-align: center;
+    }
+
+        .contact-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.4rem;
+            color: #3D2B1F;
+            margin-bottom: 12px;
+        }
+
+        .contact-hero p {
+            color: #5A4632;
+            max-width: 520px;
+            margin: 0 auto;
+        }
+
+    .contact-wrapper {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 60px 20px 90px;
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 40px;
+    }
+
+    .contact-info h2 {
+        font-family: 'Playfair Display', serif;
+        color: #3D2B1F;
+        font-size: 1.3rem;
+        margin-bottom: 16px;
+    }
+
+    .contact-info-item {
+        margin-bottom: 20px;
+    }
+
+        .contact-info-item strong {
+            display: block;
+            color: #3D2B1F;
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+        }
+
+        .contact-info-item span {
+            color: #9C836A;
+            font-size: 0.88rem;
+        }
+
+    .contact-form-card {
+        background: #FDFAF6;
+        border: 1px solid #E2D5C3;
+        border-radius: 16px;
+        padding: 32px;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+        text-align: left;
+    }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #3D2B1F;
+            margin-bottom: 6px;
+            font-size: 0.88rem;
+        }
+
+    .form-control {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #E2D5C3;
+        border-radius: 8px;
+        font-family: 'Nunito', sans-serif;
+    }
+
+    textarea.form-control {
+        resize: vertical;
+        min-height: 110px;
+    }
+
+    .btn-send {
+        width: 100%;
+        padding: 12px;
+        background: #7D5A3C;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background 0.18s;
+    }
+
+        .btn-send:hover {
+            background: #3D2B1F;
+        }
+
+    .success-msg {
+        background: #E7F0E5;
+        color: #3D6B3F;
+        border: 1px solid #C4D8C1;
+        border-radius: 8px;
+        padding: 12px 16px;
+        margin-bottom: 18px;
+        font-size: 0.9rem;
+    }
+
+    @@media (max-width: 700px) {
+        .contact-wrapper {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+<div class="contact-hero">
+    <h1>Get In Touch</h1>
+    <p>Questions about our products, an order, or just want to say hi? We'd love to hear from you.</p>
+</div>
+
+<div class="contact-wrapper">
+    <div class="contact-info">
+        <h2>Contact Info</h2>
+
+        <div class="contact-info-item">
+            <strong>Email</strong>
+            <span>hello@glownature.com</span>
+        </div>
+
+        <div class="contact-info-item">
+            <strong>Phone</strong>
+            <span>+20 100 000 0000</span>
+        </div>
+
+        <div class="contact-info-item">
+            <strong>Location</strong>
+            <span>Egypt</span>
+        </div>
+
+        <div class="contact-info-item">
+            <strong>Hours</strong>
+            <span>Sat – Thu, 10:00 AM – 6:00 PM</span>
+        </div>
+    </div>
+
+    <div class="contact-form-card">
+        @if (ViewBag.SuccessMessage != null)
+        {
+            <div class="success-msg">@ViewBag.SuccessMessage</div>
+        }
+
+        <form asp-controller="Home" asp-action="Contact" method="post">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" class="form-control" required />
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" class="form-control" required />
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" class="form-control" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-send">Send Message</button>
+        </form>
+    </div>
+</div>

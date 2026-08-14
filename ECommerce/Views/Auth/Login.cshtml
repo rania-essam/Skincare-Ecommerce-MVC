@@ -11,9 +11,9 @@
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
-        background-attachment: fixed; /* بيخلي الخلفية ثابتة وشيك مع السكرول */
+        background-attachment: fixed; 
         
-        min-height: 80vh; /* بياخد مساحة كبيرة بس بيسيب مكان للهيدر والفوتر */
+        min-height: 80vh; 
         display: flex;
         justify-content: center;
         align-items: center;
@@ -80,4 +80,11 @@
     </div>
 </div>
 
-</div>
+
+
+ 
+@section Scripts{
+@{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,4 +1,4 @@
-﻿@model Ecommerce.DAL.Entities.Product;
+﻿@model IEnumerable<Ecommerce.BLL.Dtos.GetProductDto>
 
 @{
     ViewData["Title"] = "Home";
@@ -921,6 +921,8 @@
     }
 </style>
 
+
+
 <!-- ════════════════════════════════════
      HERO
      ════════════════════════════════════ -->
@@ -1134,6 +1136,9 @@
     </div>
 </div>
 
+
+
+
 <!-- ════════════════════════════════════
      SHOP BY CATEGORY
      ════════════════════════════════════
@@ -1152,28 +1157,11 @@
               public IActionResult Index(string category = null)
               and filter products by category
         -->
-        <a asp-controller="Cateogry" asp-action="CategoryInfo" asp-route-category="skincare" class="cat-card cat-skincare">
+        <a asp-controller="Cateogry" asp-action="GetAllProducts" asp-route-categoryId="1" class="cat-card cat-skincare">
             <div class="cat-img">
                 <div class="cat-img-inner">
-                    <!--
-                        REPLACE WITH REAL IMAGE:
-                        <img src="~/images/cat-skincare.jpg" alt="Skin Care" style="width:100%;height:100%;object-fit:cover;" />
-                    -->
-                    <!-- Placeholder illustrated jar -->
-                    <svg width="100" height="110" viewBox="0 0 100 110" fill="none" style="opacity:0.75;">
-                        <ellipse cx="50" cy="100" rx="38" ry="8" fill="rgba(50,20,5,0.15)" />
-                        <rect x="12" y="40" width="76" height="56" rx="14" fill="url(#csk1)" />
-                        <ellipse cx="50" cy="40" rx="38" ry="12" fill="#C4875A" />
-                        <ellipse cx="50" cy="28" rx="28" ry="9" fill="#A0622A" />
-                        <rect x="22" y="52" width="56" height="32" rx="8" fill="rgba(253,250,246,0.12)" />
-                        <ellipse cx="50" cy="68" rx="14" ry="10" stroke="rgba(253,250,246,0.45)" stroke-width="1.2" fill="none" />
-                        <defs>
-                            <linearGradient id="csk1" x1="12" y1="40" x2="88" y2="96" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#D4956A" />
-                                <stop offset="100%" stop-color="#7D4A22" />
-                            </linearGradient>
-                        </defs>
-                    </svg>
+                
+                    <img src="~/Images/skincare.jpg" alt="Skin Care" style="width:100%; height:100%; object-fit:cover;" />
                 </div>
             </div>
             <div class="cat-info">
@@ -1185,28 +1173,11 @@
         <!--
             ENDPOINT → ProductController > Index?category=bodycare
         -->
-        <a asp-controller="Cateogry" asp-action="CategoryInfo" asp-route-category="bodycare" class="cat-card cat-bodycare">
+        <a asp-controller="Cateogry" asp-action="GetAllProducts" asp-route-categoryId="2" class="cat-card cat-bodycare">
             <div class="cat-img">
                 <div class="cat-img-inner">
-                    <!--
-                        REPLACE WITH REAL IMAGE:
-                        <img src="~/images/cat-bodycare.jpg" alt="Body Care" style="width:100%;height:100%;object-fit:cover;" />
-                    -->
-                    <svg width="90" height="110" viewBox="0 0 90 110" fill="none" style="opacity:0.75;">
-                        <ellipse cx="45" cy="102" rx="32" ry="7" fill="rgba(20,50,25,0.18)" />
-                        <rect x="20" y="22" width="50" height="76" rx="10" fill="url(#cbc1)" />
-                        <rect x="26" y="10" width="38" height="18" rx="6" fill="#4A7A50" />
-                        <rect x="30" y="4" width="30" height="10" rx="4" fill="#2D5233" />
-                        <rect x="22" y="40" width="46" height="46" rx="8" fill="rgba(253,250,246,0.12)" />
-                        <ellipse cx="45" cy="62" rx="12" ry="15" stroke="rgba(253,250,246,0.45)" stroke-width="1.2" fill="none" />
-                        <line x1="45" y1="47" x2="45" y2="77" stroke="rgba(253,250,246,0.3)" stroke-width="1" />
-                        <defs>
-                            <linearGradient id="cbc1" x1="20" y1="22" x2="70" y2="98" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#7AAE80" />
-                                <stop offset="100%" stop-color="#2D5233" />
-                            </linearGradient>
-                        </defs>
-                    </svg>
+                     <img src="~/Images/bodycare.jpg" alt="Body Care" style="width:100%; height:100%; object-fit:cover;" />
+
                 </div>
             </div>
             <div class="cat-info">
@@ -1218,29 +1189,11 @@
         <!--
             ENDPOINT → ProductController > Index?category=haircare
         -->
-        <a asp-controller="Cateogry" asp-action="CategoryInfo" asp-route-category="haircare" class="cat-card cat-haircare">
+        <a asp-controller="Cateogry" asp-action="GetAllProducts" asp-route-categoryId="3" class="cat-card cat-haircare">
             <div class="cat-img">
                 <div class="cat-img-inner">
-                    <!--
-                        REPLACE WITH REAL IMAGE:
-                        <img src="~/images/cat-haircare.jpg" alt="Hair Care" style="width:100%;height:100%;object-fit:cover;" />
-                    -->
-                    <svg width="80" height="110" viewBox="0 0 80 110" fill="none" style="opacity:0.75;">
-                        <ellipse cx="40" cy="103" rx="30" ry="6" fill="rgba(50,30,10,0.15)" />
-                        <rect x="14" y="28" width="52" height="72" rx="12" fill="url(#chc1)" />
-                        <rect x="22" y="16" width="36" height="18" rx="6" fill="#9C836A" />
-                        <rect x="28" y="8" width="24" height="12" rx="4" fill="#7D5A3C" />
-                        <rect x="18" y="46" width="44" height="42" rx="8" fill="rgba(253,250,246,0.12)" />
-                        <ellipse cx="40" cy="66" rx="12" ry="14" stroke="rgba(253,250,246,0.45)" stroke-width="1.2" fill="none" />
-                        <line x1="40" y1="52" x2="40" y2="80" stroke="rgba(253,250,246,0.30)" stroke-width="1" />
-                        <line x1="32" y1="63" x2="48" y2="70" stroke="rgba(253,250,246,0.22)" stroke-width="1" />
-                        <defs>
-                            <linearGradient id="chc1" x1="14" y1="28" x2="66" y2="100" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#C4A882" />
-                                <stop offset="100%" stop-color="#7D5A3C" />
-                            </linearGradient>
-                        </defs>
-                    </svg>
+                   <img src="~/Images/haircare.jpg" alt="Hair Care" style="width:100%; height:100%; object-fit:cover;" />
+
                 </div>
             </div>
             <div class="cat-info">
@@ -1263,134 +1216,61 @@
     <h2 class="sec-title">Featured Products</h2>
     <p class="sec-sub">Best sellers loved by nature skincare enthusiasts.</p>
 
-    <div class="products-grid">
 
+
+  <div class="products-grid">
+    @foreach (var product in Model)
+    {
+        <div class="product-card">
+            <a asp-controller="Product" asp-action="Details" asp-route-id="@product.Id"
+               style="text-decoration:none; color:inherit; display:block;">
+                <div class="prod-img">
+                    <div class="prod-img-inner">
+                        <img src="@product.ImageUrl" alt="@product.Name"
+                             style="width:100%; height:100%; object-fit:cover;" />
+                    </div>
+                    @if (product.IsBestseller)
+                    {
+                        <span class="prod-badge">Bestseller</span>
+                    }
+                    else if (product.IsNew)
+                    {
+                        <span class="prod-badge" style="background:var(--green);">New</span>
+                    }
+                </div>
+                <div class="prod-info">
+                    <div class="prod-name">@product.Name</div>
+                    <div class="prod-stars">
+                        @for (int i = 1; i <= 5; i++)
+                        {
+                            if (i <= Math.Round(product.Rating))
+                            {
+                                <span class="star">★</span>
+                            }
+                            else
+                            {
+                                <span class="star0">★</span>
+                            }
+                        }
+                    </div>
+                </div>
+            </a>
+
+            <div class="prod-footer" style="padding: 0 18px 20px;">
+                <div class="prod-price">@product.Price.ToString("C")</div>
+
+                <form asp-controller="Cart" asp-action="Add" method="post" style="display:inline;">
+                    <input type="hidden" name="productId" value="@product.Id" />
+                    <input type="hidden" name="quantity" value="1" />
+                    <button type="submit" class="btn-cart">Add To Cart</button>
+                </form>
+            </div>
+        </div>
+    }
+</div>
        
-        <!-- Static placeholder card 1 -->
-        <a asp-controller="Product" asp-action="Details" asp-route-id="1" class="product-card">
-            <div class="prod-img">
-                <div class="prod-img-inner">
-                    <svg width="80" height="120" viewBox="0 0 80 120" fill="none" style="opacity:0.8;">
-                        <rect x="15" y="24" width="50" height="84" rx="10" fill="url(#pp1)" />
-                        <rect x="22" y="12" width="36" height="18" rx="5" fill="#8C4A28" />
-                        <rect x="28" y="6" width="24" height="10" rx="3" fill="#6B3F24" />
-                        <ellipse cx="40" cy="64" rx="12" ry="14" stroke="rgba(253,250,246,0.45)" stroke-width="1" fill="none" />
-                        <defs>
-                            <linearGradient id="pp1" x1="15" y1="24" x2="65" y2="108" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#C4875A" />
-                                <stop offset="100%" stop-color="#5C2E10" />
-                            </linearGradient>
-                        </defs>
-                    </svg>
-                </div>
-                <span class="prod-badge">Bestseller</span>
-            </div>
-            <div class="prod-info">
-                <div class="prod-cat">Moisturizer</div>
-                <div class="prod-name">Botanical Glow Cream</div>
-                <div class="prod-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
-                <div class="prod-footer">
-                    <div class="prod-price">$28<span> USD</span></div>
-                    <!--
-                        ENDPOINT → CartController > Add (POST)
-                        Wire up: asp-controller="Cart" asp-action="Add" asp-route-id="1"
-                    -->
-                    <button class="btn-cart">Add To Cart</button>
-                </div>
-            </div>
-        </a>
-
-        <!-- Static placeholder card 2 -->
-        <a asp-controller="Product" asp-action="Details" asp-route-id="2" class="product-card">
-            <div class="prod-img">
-                <div class="prod-img-inner">
-                    <svg width="60" height="120" viewBox="0 0 60 120" fill="none" style="opacity:0.8;">
-                        <rect x="12" y="20" width="36" height="88" rx="8" fill="url(#pp2)" />
-                        <rect x="16" y="10" width="28" height="16" rx="5" fill="#4A7A50" />
-                        <rect x="19" y="4" width="22" height="10" rx="3" fill="#2D5233" />
-                        <ellipse cx="30" cy="62" rx="9" ry="12" stroke="rgba(253,250,246,0.45)" stroke-width="1" fill="none" />
-                        <defs>
-                            <linearGradient id="pp2" x1="12" y1="20" x2="48" y2="108" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#7AAE80" />
-                                <stop offset="100%" stop-color="#2D5233" />
-                            </linearGradient>
-                        </defs>
-                    </svg>
-                </div>
-                <span class="prod-badge" style="background:var(--green);">New</span>
-            </div>
-            <div class="prod-info">
-                <div class="prod-cat">Serum</div>
-                <div class="prod-name">Botanical Glow Cream</div>
-                <div class="prod-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star0">★</span></div>
-                <div class="prod-footer">
-                    <div class="prod-price">$28<span> USD</span></div>
-                    <button class="btn-cart">Add To Cart</button>
-                </div>
-            </div>
-        </a>
-
-        <!-- Static placeholder card 3 -->
-        <a asp-controller="Product" asp-action="Details" asp-route-id="3" class="product-card">
-            <div class="prod-img">
-                <div class="prod-img-inner">
-                    <svg width="100" height="100" viewBox="0 0 100 100" fill="none" style="opacity:0.8;">
-                        <ellipse cx="50" cy="50" rx="42" ry="36" fill="url(#pp3)" />
-                        <ellipse cx="50" cy="50" rx="30" ry="24" fill="rgba(253,250,246,0.12)" />
-                        <ellipse cx="50" cy="28" rx="22" ry="7" fill="#9C6040" />
-                        <ellipse cx="50" cy="52" rx="13" ry="15" stroke="rgba(253,250,246,0.42)" stroke-width="1.2" fill="none" />
-                        <defs>
-                            <linearGradient id="pp3" x1="8" y1="14" x2="92" y2="86" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#D4A882" />
-                                <stop offset="100%" stop-color="#8C4A28" />
-                            </linearGradient>
-                        </defs>
-                    </svg>
-                </div>
-                <span class="prod-badge">Top Rated</span>
-            </div>
-            <div class="prod-info">
-                <div class="prod-cat">Cleanser</div>
-                <div class="prod-name">Botanical Glow Cream</div>
-                <div class="prod-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
-                <div class="prod-footer">
-                    <div class="prod-price">$28<span> USD</span></div>
-                    <button class="btn-cart">Add To Cart</button>
-                </div>
-            </div>
-        </a>
-
-        <!-- Static placeholder card 4 -->
-        <a asp-controller="Product" asp-action="Details" asp-route-id="4" class="product-card">
-            <div class="prod-img">
-                <div class="prod-img-inner">
-                    <svg width="60" height="120" viewBox="0 0 60 120" fill="none" style="opacity:0.8;">
-                        <rect x="10" y="22" width="40" height="86" rx="9" fill="url(#pp4)" />
-                        <rect x="14" y="12" width="32" height="16" rx="5" fill="#B58A6E" />
-                        <rect x="18" y="5" width="24" height="10" rx="3" fill="#9C836A" />
-                        <ellipse cx="30" cy="62" rx="10" ry="13" stroke="rgba(253,250,246,0.42)" stroke-width="1" fill="none" />
-                        <defs>
-                            <linearGradient id="pp4" x1="10" y1="22" x2="50" y2="108" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#C4A882" />
-                                <stop offset="100%" stop-color="#7D5A3C" />
-                            </linearGradient>
-                        </defs>
-                    </svg>
-                </div>
-            </div>
-            <div class="prod-info">
-                <div class="prod-cat">Hair Care</div>
-                <div class="prod-name">Botanical Glow Cream</div>
-                <div class="prod-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star0">★</span></div>
-                <div class="prod-footer">
-                    <div class="prod-price">$28<span> USD</span></div>
-                    <button class="btn-cart">Add To Cart</button>
-                </div>
-            </div>
-        </a>
-
-    </div>
-
+       </div>
+  
     <div style="margin-top:40px;">
         <!--
             ENDPOINT → ProductController > Index (full shop)
@@ -1406,37 +1286,18 @@
      ════════════════════════════════════ -->
 <div class="philosophy">
 
-    <div class="phil-visual">
-        <!--
-            REPLACE WITH REAL PHOTO:
-            .phil-visual { background: url('/images/philosophy.jpg') center/cover; }
-        -->
-        <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.35;" viewBox="0 0 500 420" preserveAspectRatio="xMidYMid slice">
-            <ellipse cx="80" cy="90" rx="120" ry="55" fill="#2D5233" transform="rotate(-18 80 90)" />
-            <ellipse cx="420" cy="70" rx="100" ry="48" fill="#3A6B42" transform="rotate(14 420 70)" />
-            <ellipse cx="50" cy="360" rx="130" ry="58" fill="#4A7A50" transform="rotate(24 50 360)" />
-            <ellipse cx="450" cy="380" rx="110" ry="50" fill="#2D5233" transform="rotate(-14 450 380)" />
-            <line x1="80" y1="90" x2="120" y2="180" stroke="#1A3D1F" stroke-width="3" />
-            <line x1="50" y1="360" x2="100" y2="265" stroke="#1A3D1F" stroke-width="3" />
-        </svg>
-        <!-- Floating nature jar -->
-        <svg width="160" height="160" viewBox="0 0 160 160" fill="none" style="position:relative;z-index:2;filter:drop-shadow(0 18px 36px rgba(20,60,25,0.4));animation:floatUp 5s 1s ease-in-out infinite;">
-            <ellipse cx="80" cy="148" rx="50" ry="8" fill="rgba(20,60,25,0.25)" />
-            <rect x="24" y="64" width="112" height="76" rx="14" fill="url(#pjGrad)" />
-            <ellipse cx="80" cy="64" rx="56" ry="15" fill="#5A8C60" />
-            <ellipse cx="80" cy="50" rx="42" ry="13" fill="#4A7A50" />
-            <rect x="38" y="38" width="84" height="15" rx="5" fill="#3A6B42" />
-            <ellipse cx="80" cy="102" rx="20" ry="15" stroke="rgba(253,250,246,0.40)" stroke-width="1.5" fill="none" />
-            <line x1="80" y1="88" x2="80" y2="118" stroke="rgba(253,250,246,0.28)" stroke-width="1" />
-            <ellipse cx="62" cy="50" rx="11" ry="5" fill="rgba(253,250,246,0.18)" transform="rotate(-10 62 50)" />
-            <defs>
-                <linearGradient id="pjGrad" x1="24" y1="64" x2="136" y2="140" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#6B9E72" />
-                    <stop offset="100%" stop-color="#2D5233" />
-                </linearGradient>
-            </defs>
-        </svg>
-    </div>
+   <div class="phil-visual">
+    <img src="~/images/posterskin.jfif" alt="Our natural skincare philosophy"
+         style="width:100%; height:100%; object-fit:cover; position:absolute; inset:0;" />
+</div>
+
+
+
+
+
+
+
+
 
     <div class="phil-text">
         <div class="phil-label">Our Philosophy</div>
@@ -1460,18 +1321,18 @@
      ════════════════════════════════════
      ENDPOINT → HomeController > Subscribe (POST)
      ════════════════════════════════════ -->
-<section class="section newsletter-section section-center">
+@* <section class="section newsletter-section section-center">
     <div class="newsletter-inner">
         <h2 class="sec-title">Join Our Natural Beauty Community</h2>
-        <p class="sec-sub">Get skincare tips, exclusive offers, and wellness inspiration.</p>
+        <p class="sec-sub">Get skincare tips, exclusive offers, and wellness inspiration.</p> *@
 
-        <!--
+     @*    <!--
             ENDPOINT → HomeController > Subscribe [HttpPost]
             Action signature: public IActionResult Subscribe(string email)
         -->
         <form class="newsletter-form" asp-controller="Home" asp-action="Subscribe" method="post">
             <input class="newsletter-input" type="email" name="email" placeholder="Enter your email" />
             <button type="submit" class="newsletter-btn">Subscribe</button>
-        </form>
+        </form> *@
     </div>
 </section>

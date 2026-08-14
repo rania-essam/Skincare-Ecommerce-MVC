@@ -19,7 +19,122 @@ namespace Ecommerce.DAL
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+
+
             base.OnModelCreating(modelBuilder);
+
+            // seeding products data 
+            modelBuilder.Entity<Cateogry>().HasData(
+                            new Cateogry
+                            {
+                                Id = 1,
+                                Name = "Skin Care",
+                                Description = "Premium organic skincare products",
+                                ImageUrl = "~/Images/Categories/skincare.jpg"
+                            },
+                            new Cateogry
+                            {
+                                Id = 2,
+                                Name = "Body Care",
+                                Description = "Nourishing body lotions and scrubs",
+                                ImageUrl = "~/Images/Categories/bodycare.jpg"
+                            },
+                            new Cateogry
+                            {
+                                Id = 3,
+                                Name = "Hair Care",
+                                Description = "Natural haircare and oils",
+                                ImageUrl = "~/Images/Categories/haircare.jpg"
+                            }
+                        );
+
+
+            modelBuilder.Entity<Product>().HasData(
+                new Product
+                {
+                    Id = 1,
+                    Name = "Rose Hip Glow Serum",
+                    Description = "Brightening vitamin C & rosehip oil",
+                    Price = 42.00m,
+                    StockQuantity = 50,
+                    ImageUrl = "/Images/SkinCare/1.jpg",
+                    Brand = "Botany",
+                    SkinType = SkinType.All,
+                    CategorySlug = "skin",
+                    ImageEmoji = "✨",
+                    ImageBg = "#FFFDF9",
+                    IsBestseller = true,
+                    IsNew = false,
+                    Rating = 4.8,
+                    ReviewCount = 312,
+                    CateogryId = 1,
+                    IsAvailable = true
+                },
+                new Product
+                {
+                    Id = 2,
+                    Name = "Calendula Moisture Cream",
+                    Description = "Deep hydration for sensitive skin",
+                    Price = 38.00m,
+                    StockQuantity = 40,
+                    ImageUrl = "/Images/SkinCare/2.jpg",
+                    Brand = "Botany",
+                    SkinType = SkinType.Sensitive,
+                    CategorySlug = "skin",
+                    ImageEmoji = "🌼",
+                    ImageBg = "#F7F5F0",
+                    IsBestseller = false,
+                    IsNew = false,
+                    Rating = 4.7,
+                    ReviewCount = 205,
+                    CateogryId = 1,
+                    IsAvailable = true
+                },
+
+
+                new Product
+                {
+                    Id = 3,
+                    Name = "Vanilla Bean Body Butter",
+                    Description = "Creamy, gourmand hydration for dry winter skin",
+                    Price = 36.00m,
+                    StockQuantity = 30,
+                    ImageUrl = "/Images/BodyCare/11.png",
+                    Brand = "Botany",
+                    SkinType = SkinType.Dry,
+                    CategorySlug = "body",
+                    ImageEmoji = "🍦",
+                    ImageBg = "#FCFBF7",
+                    IsBestseller = true,
+                    IsNew = false,
+                    Rating = 4.9,
+                    ReviewCount = 540,
+                    CateogryId = 2,
+                    IsAvailable = true
+                },
+
+                new Product
+                {
+                    Id = 4,
+                    Name = "Biotin Growth Serum",
+                    Description = "Concentrated formula for thicker, fuller hair",
+                    Price = 45.00m,
+                    StockQuantity = 25,
+                    ImageUrl = "/Images/HairCare/Natural hair oil for hair growth 💗.jfif",
+                    Brand = "Botany",
+                    SkinType = SkinType.All,
+                    CategorySlug = "hair",
+                    ImageEmoji = "🌿",
+                    ImageBg = "#F4F7F4",
+                    IsBestseller = true,
+                    IsNew = true,
+                    Rating = 4.9,
+                    ReviewCount = 310,
+                    CateogryId = 3,
+                    IsAvailable = true
+                }
+            );
+
             modelBuilder.Entity<ApplicationUser>( user =>
             {
                 user.HasKey(u => u.Id);
@@ -69,6 +184,14 @@ namespace Ecommerce.DAL
                             .OnDelete(DeleteBehavior.Cascade);
 
 
+                modelBuilder.Entity<Product>()
+    .Property(p => p.Ingredients)
+    .HasConversion(
+        v => string.Join(',', v),
+        v => new List<string>(v.Split(',', StringSplitOptions.RemoveEmptyEntries))
+    );
+
+
             }
             );
 
@@ -95,6 +218,10 @@ namespace Ecommerce.DAL
         public DbSet<Order> Orders { get; set; }
 
         public DbSet<OrderItem> OrderItems { get; set; }
+
+        public DbSet<ContactMessage> ContactMessages { get; set; }
+
+        public DbSet<WishlistItem> WishlistItems { get; set; }
 
 
     }

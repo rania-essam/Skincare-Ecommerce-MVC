@@ -1,11 +1,13 @@
 ﻿@using ECommerce.PL.ViewModels.Userauth
-@model CreateAccountVM
+@model RegisterVM
+
+
+
 
 @{
     ViewData["Title"] = "Join R bloom";
 }
 <style>
-    /* الحاوية الأساسية */
     .auth-wrapper {
         background-image: url('/Images/ppg.png');
         background-size: cover;
@@ -49,24 +51,26 @@
         <h2>Plant Your Roots</h2>
         <p>Create an account to join the R bloom family.</p>
 
+
+
         <form asp-action="Register" asp-controller="Auth" method="post">
 
-            <div class="form-group">
+            <div class="form-group" asp-validation-summary="All" class="text-danger">
                 <label for="FullName">Full Name</label>
-                <input type="text" id="FullName" name="UserName" placeholder="Enter ur Name " required />
+                <input type="text" id="FullName" name="FullName" placeholder="Enter ur Name " required />
             </div>
 
-            <div class="form-group">
+            <div class="form-group" asp-validation-summary="All">
                 <label for="Email">Email Address</label>
                 <input type="email" id="Email" name="Email" placeholder="Enter ur Email" required />
             </div>
 
-            <div class="form-group">
+            <div class="form-group" asp-validation-summary="All">
                 <label for="Password">Password</label>
                 <input type="password" id="Password" name="Password" placeholder="Create a password" required />
             </div>
 
-            <div class="form-group">
+            <div class="form-group" asp-validation-summary="All">
                 <label for="ConfirmPassword">Confirm Password</label>
                 <input type="password" id="ConfirmPassword" name="ConfirmPassword" placeholder="Confirm password" required />
             </div>
@@ -79,3 +83,9 @@
         </div>
     </div>
 </div>
+
+@section Scripts{
+@{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

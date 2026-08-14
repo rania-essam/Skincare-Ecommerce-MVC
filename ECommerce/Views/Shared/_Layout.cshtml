@@ -294,7 +294,6 @@
         .site-main {
             flex: 1;
         }
-        /* ══ FOOTER UPDATED (COMPACT VERSION) ══ */
         .site-footer {
             background: #12100E; /* لون متماشي مع Hades */
             padding: 40px 0 20px; /* تقليل الـ Padding العلوي والسفلي */
@@ -426,6 +425,7 @@
         }
     </style>
 </head>
+
 <body>
 
     <!-- ══ NAVBAR ══ -->
@@ -486,18 +486,8 @@
                     </svg>
                 </a>
 
-                <!-- Auth buttons -->
-                <!-- ENDPOINT: AuthController > Login -->
-                <a asp-controller="Auth" asp-action="Login" class="btn-login">Login</a>
-                <!-- ENDPOINT: AuthController > Register -->
-                <a asp-controller="Auth" asp-action="Register" class="btn-register">Register</a>
+                <partial name="_Loginpartial"></partial>
 
-                <!-- Hamburger (mobile) -->
-                <button class="nav-toggle" id="navToggle">
-                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
-                    </svg>
-                </button>
             </div>
         </nav>
 
@@ -568,13 +558,13 @@
                 <div class="footer-col-title">Categories</div>
                 <div class="footer-links">
                     <!-- ENDPOINT: ProductController > Index?category=skincare -->
-                    <a asp-controller="Product" asp-action="Index" asp-route-category="skincare">Skin Care</a>
+                    <a asp-controller="Cateogry" asp-action="GetAllProducts" asp-route-categoryId="1"> Skin Care</a>
                     <!-- ENDPOINT: ProductController > Index?category=bodycare -->
-                    <a asp-controller="Product" asp-action="Index" asp-route-category="bodycare">Body Care</a>
+                    <a asp-controller="Cateogry" asp-action="GetAllProducts" asp-route-categoryId="2">Body Care</a>
                     <!-- ENDPOINT: ProductController > Index?category=haircare -->
-                    <a asp-controller="Product" asp-action="Index" asp-route-category="haircare">Hair Care</a>
+                    <a asp-controller="Cateogry" asp-action="GetAllProducts" asp-route-categoryId="3" asp-route-categoryId="3">Hair Care</a>
                     <!-- ENDPOINT: ProductController > Index?category=essentialoils -->
-                    <a asp-controller="Product" asp-action="Index" asp-route-category="essentialoils">Essential Oils</a>
+                    <a asp-controller="Product" asp-action="Index">Essential Oils</a>
                 </div>
             </div>
 
@@ -591,10 +581,10 @@
 
         </div>
 
-        <div class="main-footer">
-            <span>&copy; 2026 Glow Nature. All rights reserved.</span>
-            <a asp-controller="Home" asp-action="Privacy">Privacy Policy</a>
-        </div>
+       <div class="footer-bottom">
+    <span>&copy; 2026 Glow Nature. All rights reserved.</span>
+    <a asp-controller="Home" asp-action="Privacy">Privacy Policy</a>
+</div>
     </footer>
 
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
@@ -612,6 +602,6 @@
         });
     </script>
 
-    @await RenderSectionAsync("Scripts", required: false)
+  @await RenderSectionAsync("Scripts", required: false)     
 </body>
 </html>

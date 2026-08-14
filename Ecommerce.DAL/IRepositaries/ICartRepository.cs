@@ -7,5 +7,7 @@ namespace Ecommerce.DAL.IRepositaries
 {
     public interface ICartRepository : IGenericRepo<Cart>
     {
+        Task<Cart?> GetCartByUserIdAsync(string userId);
+
     }
 }
